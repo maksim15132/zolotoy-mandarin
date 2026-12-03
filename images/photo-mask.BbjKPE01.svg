@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="xMidYMid meet" width="1044" height="940" viewBox="0 0 1044 940" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Ellipse 76" filter="url(#filter0_f_legends_photo)">
+    <ellipse cx="522" cy="385" rx="318" ry="228" fill="#FFFFFF"/>
+  </g>
+  <defs>
+    <filter id="filter0_f_legends_photo" x="-220" y="-220" width="1484" height="1380" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="88" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>
