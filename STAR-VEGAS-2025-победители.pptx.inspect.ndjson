@@ -1,0 +1,13 @@
+{"kind":"deck","id":"pr/fu94ym","name":"Deck"}
+{"kind":"layout","id":"ly/98z6dwz6","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/mhozelob","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/szylsr2d","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/gnip0vul","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/bmp4fihk","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/eh8j6hsv","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/bix8zy5w","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/v2fkjt","slideIndex":0,"layout":{"id":"ly/bix8zy5w","name":"Blank"},"title":"ПОБЕДИТЕЛИ","textShapes":2,"backgroundColor":"rgba(17,19,33,1)"}
+{"kind":"textbox","id":"sh/x8ba5on6","slideIndex":0,"position":{"left":72,"top":34,"width":1120,"height":56},"name":"title","text":"ПОБЕДИТЕЛИ","geometry":"rect","lineWidth":0,"style":{"fontSize":37.33,"typeface":"Arial","color":"#F6C85F","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/a5kru9ov","slideIndex":0,"position":{"left":74,"top":91,"width":1100,"height":32},"name":"subtitle","text":"Главная премия 10А класса","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#E8E9EF","alignment":"left"}}
+{"kind":"table","id":"tb/yd03q98v","slideIndex":0,"position":{"left":74,"top":142,"width":1132,"height":526},"name":"","rows":15,"cols":2,"preview":"Номинация | Победитель"}
+{"kind":"notes","id":"nt/v2fkjt","slideIndex":0,"text":""}

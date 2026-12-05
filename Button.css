@@ -17694,3 +17694,58 @@ body {
   background-clip: border-box !important;
   text-shadow: 0 2px 10px rgba(16, 43, 64, 0.35);
 }
+/* Extend the audience-nomination photo to the section edge and fade it into page blue */
+.nominate {
+  background-color: #6d96b5 !important;
+}
+.nominate__bg {
+  height: 148% !important;
+  bottom: 0 !important;
+}
+.nominate__media::after {
+  z-index: 2;
+  bottom: 0 !important;
+  height: clamp(9rem, 14vw, 13rem) !important;
+  background: linear-gradient(
+    180deg,
+    rgba(109, 150, 181, 0) 0%,
+    rgba(109, 150, 181, 0.18) 30%,
+    rgba(109, 150, 181, 0.58) 68%,
+    #6d96b5 100%
+  ) !important;
+}
+/* Fade into the audience-nomination photo from the nominations section above */
+.nominate__media::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: clamp(9rem, 14vw, 13rem);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #6d96b5 0%,
+    rgba(109, 150, 181, 0.88) 24%,
+    rgba(109, 150, 181, 0.58) 52%,
+    rgba(109, 150, 181, 0.22) 78%,
+    rgba(109, 150, 181, 0) 100%
+  );
+}
+/* Hide the active-slide radial glow on phones; it reads as a dark oval on blue */
+@media (max-width: 48rem) {
+  .nominations__glow {
+    display: none !important;
+  }
+}
+
+/* Apply a rich red gradient to headings while keeping the dated hero title white */
+:is(h1, h2, h3, h4, h5, h6):not(.hero__title),
+.nominations__title {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background: linear-gradient(180deg, #f2f5f7 0%, #b9c9d6 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
