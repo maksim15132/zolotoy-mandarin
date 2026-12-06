@@ -6,6 +6,56 @@
     font-display: swap
 }
 
+/* Fade the school photo into the blue section below on desktop too. */
+.audience::after {
+  content: none !important;
+  display: none !important;
+}
+.audience__media .audience__bg {
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  -webkit-mask-size: 100% 100% !important;
+  mask-size: 100% 100% !important;
+}
+
+/* Final footer override: show the photo instead of the flat blue fill. */
+.footer {
+  background-color: #6d96b5 !important;
+  background-image: url("images/IMG_0855.PNG") !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+/* Show the new mountain image behind the footer content. */
+.footer {
+  background-color: #6d96b5 !important;
+  background-image: url("images/IMG_0855.PNG") !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
 @font-face {
     font-family: Old King;
     src: url(https://static.slay-award.ru/922e833b/fonts/old-king_bold.woff2)format("woff2"),url(https://static.slay-award.ru/922e833b/fonts/old-king_bold.woff)format("woff");
@@ -17391,6 +17441,65 @@ body {
   background-color: #6d96b5 !important;
   background-image: none !important;
 }
+
+/* Remove the decorative translucent ellipse from the legends on all screens. */
+.legends__picture-glow {
+  display: none !important;
+}
+
+/* Slider arrows stay on their static image; hover videos are disabled. */
+.legends__arrow .slider-arrow__fx,
+.nominations__arrow .slider-arrow__fx,
+.winners__arrow .slider-arrow__fx {
+  display: none !important;
+}
+.legends__arrow .slider-arrow__fallback,
+.nominations__arrow .slider-arrow__fallback,
+.winners__arrow .slider-arrow__fallback {
+  display: block !important;
+}
+.legends__arrow .slider-arrow__fallback,
+.nominations__arrow .slider-arrow__fallback,
+.winners__arrow .slider-arrow__fallback {
+  transition: transform 140ms ease-out !important;
+}
+.legends__arrow:active .slider-arrow__fallback,
+.nominations__arrow:active .slider-arrow__fallback,
+.winners__arrow:active .slider-arrow__fallback {
+  transform: scale(.88) !important;
+}
+
+/* Match the desktop photo fade on mobile at both the top and the bottom. */
+.audience::after {
+  content: none !important;
+  display: none !important;
+}
+.audience__media .audience__bg {
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  -webkit-mask-size: 100% 100% !important;
+  mask-size: 100% 100% !important;
+}
 .header,
 .header__drawer,
 .partners,
@@ -17432,7 +17541,7 @@ body {
   -webkit-text-fill-color: #9f2439 !important;
 }
 /* Blue, red, green and silver accents */ :root {
-  --theme-red: #c83249;
+  --theme-red: #b3001f;
   --theme-red-dark: #9f2439;
   --theme-green: #4f8d70;
   --theme-silver: #dce5ed;
@@ -17463,12 +17572,56 @@ body {
   -webkit-background-clip: text !important;
   background-clip: text !important;
 }
+
+/* Keep the upper marks (for example, Й) inside the clipped winner names. */
+.winner-card__name {
+  height: 5rem;
+  padding-top: 0.12em;
+  line-height: 1.08;
+}
+.winner-card__body {
+  grid-template-rows: 2.1rem 5rem minmax(3.875rem, auto);
+}
+@media (max-width: 48rem) {
+  .winner-card__name {
+    height: 4.25rem;
+    padding-top: 0.12em;
+    line-height: 1.08;
+  }
+  .winner-card__body {
+    grid-template-rows: 1.8375rem 4.25rem minmax(3rem, auto);
+  }
+
+  /* Hide the remaining glow layers and the oddly clipped corner ornament. */
+  .legends__picture-glow-img,
+  .home-stone--nominate-br {
+    display: none !important;
+  }
+
+  /* Keep the plate fully visible above the nomination heading and double its size. */
+  .nominate__decor--tl {
+    width: min(116vw, 21rem) !important;
+    top: 0 !important;
+    right: 0 !important;
+  }
+
+  /* Remove the thin colored seam at the section boundary on phones. */
+  .nominate {
+    border-top: 0 !important;
+  }
+}
 .hero__date {
   color: var(--theme-silver) !important;
   -webkit-text-fill-color: var(--theme-silver) !important;
 }
 .footer__legal {
-  border-image-source: linear-gradient(90deg, var(--theme-red), var(--theme-silver), var(--theme-green)) !important;
+  border-image-source: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    var(--theme-red) 47%,
+    var(--theme-red) 53%,
+    #ffffff 100%
+  ) !important;
 }
 .footer__legal-link,
 .footer__copy,
@@ -17748,4 +17901,231 @@ body {
   background: linear-gradient(180deg, #f2f5f7 0%, #b9c9d6 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
+}
+
+/* Cover the one-pixel seam above the audience nomination section on mobile. */
+@media (max-width: 48rem) {
+  .nominate {
+    margin-top: 0 !important;
+    position: relative !important;
+    z-index: 2 !important;
+    box-shadow: none !important;
+  }
+  .nominations .nominations__swiper {
+    padding-bottom: calc(.25rem + 1px) !important;
+  }
+
+  /* Keep the mobile photo fades continuous without hard blue bands. */
+  .nominate__media::before {
+    top: -3px !important;
+    height: calc(clamp(9rem, 14vw, 13rem) + 3px) !important;
+    background: linear-gradient(
+      180deg,
+      #6d96b5 0,
+      rgba(109, 150, 181, 0.94) 3%,
+      rgba(109, 150, 181, 0.78) 22%,
+      rgba(109, 150, 181, 0.48) 52%,
+      rgba(109, 150, 181, 0.16) 80%,
+      rgba(109, 150, 181, 0) 100%
+    ) !important;
+  }
+  .nominate__media::after {
+    bottom: 0 !important;
+    height: clamp(9rem, 14vw, 13rem) !important;
+  }
+
+  /* Hide the clipped dark edge of the mobile grass ornament. */
+  .audience__decor--right {
+    display: none !important;
+  }
+
+  /* Overlap the section and photo edges to prevent one-pixel seams. */
+  .audience {
+    margin-top: 0 !important;
+  }
+  .audience__media {
+    margin-top: -2% !important;
+  }
+  .audience__media .audience__bg {
+    -webkit-mask-image: linear-gradient(
+      180deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.08) 4%,
+      rgba(0, 0, 0, 0.32) 10%,
+      #000 20%
+    ) !important;
+    mask-image: linear-gradient(
+      180deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.08) 4%,
+      rgba(0, 0, 0, 0.32) 10%,
+      #000 20%
+    ) !important;
+  }
+
+  /* Fade the school photo into the blue section below instead of a black band. */
+  .audience::after {
+    bottom: 0 !important;
+    height: clamp(8rem, 14vw, 13rem) !important;
+    background: linear-gradient(
+      180deg,
+      rgba(109, 150, 181, 0) 0%,
+      rgba(109, 150, 181, 0.3) 42%,
+      rgba(109, 150, 181, 0.72) 72%,
+      #6d96b5 100%
+    ) !important;
+  }
+
+  /* The colored rule beneath the fixed header appears as a stray top seam. */
+  .header::after {
+    display: none !important;
+    content: none !important;
+  }
+}
+
+/* Use IMG_0855 as a centered foreground layer over the modal background. */
+.nominate-modal__dialog,
+.nominate-modal__sticky {
+  background-position: center top, center top !important;
+  background-size: auto 100%, cover !important;
+}
+
+/* Keep the venue photo transition identical on desktop and mobile. */
+.audience::after {
+  content: none !important;
+  display: none !important;
+}
+.audience__media .audience__bg {
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.12) 2%,
+    rgba(0, 0, 0, 0.48) 5%,
+    #000 11%,
+    #000 89%,
+    rgba(0, 0, 0, 0.48) 95%,
+    rgba(0, 0, 0, 0.12) 98%,
+    transparent 100%
+  ) !important;
+  -webkit-mask-size: 100% 100% !important;
+  mask-size: 100% 100% !important;
+}
+
+/* Ensure the footer photo wins over earlier background resets. */
+.footer {
+  background-color: #6d96b5 !important;
+  background-image: url('images/IMG_0855.PNG') !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+.footer::before {
+  background: transparent !important;
+}
+
+/* Keep the FAQ area clear; the footer photo begins only after the final question. */
+.faq {
+  margin-bottom: 0 !important;
+  background-color: #6d96b5 !important;
+}
+
+/* Fade the footer mountain image in from the page blue at its top edge. */
+.footer::before {
+  content: "" !important;
+  display: block !important;
+  height: clamp(9rem, 18vw, 18rem) !important;
+  background: linear-gradient(
+    180deg,
+    #6d96b5 0%,
+    rgba(109, 150, 181, 0.88) 28%,
+    rgba(109, 150, 181, 0.48) 64%,
+    rgba(109, 150, 181, 0) 100%
+  ) !important;
+}
+
+/* Light silver copy remains readable over the snowy photo. */
+.faq__question-text,
+.faq__answer,
+.faq__subtitle,
+.faq__bullets,
+.footer__nav-link,
+.footer__legal-link,
+.footer__copy,
+.footer__copy-mark,
+.footer__credit {
+  color: #edf2f6 !important;
+  -webkit-text-fill-color: #edf2f6 !important;
+}
+
+/* Recolor the Metacorp mark to white. */
+.footer__partner--metacorp {
+  filter: brightness(0) invert(1) !important;
+}
+
+@media (max-width: 48rem) {
+  .header__drawer-link[data-auth-guest] {
+    display: none !important;
+  }
+}
+
+/* Footer navigation requested in white, including hover and keyboard focus. */
+.footer__nav-link,
+.footer__nav-link:visited,
+.footer__nav-link:hover,
+.footer__nav-link:focus-visible {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+/* Give the wreath room below the copy; keep the side decorations visible. */
+.golden-ticket {
+  padding-top: 5.5rem !important;
+}
+.golden-ticket__visual {
+  width: min(94%, 102rem) !important;
+  max-width: 102rem !important;
+  margin: 1rem auto 0 !important;
+}
+.golden-ticket__layer--foreground {
+  z-index: 3 !important;
+}
+.golden-ticket__layer--ticket {
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+@media (max-width: 48rem) {
+  .golden-ticket {
+    padding-top: 3.5rem !important;
+  }
+  .golden-ticket__visual {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 0.25rem calc(50% - 50vw) -0.75rem !important;
+  }
+  .golden-ticket__scene {
+    aspect-ratio: 2048 / 1142 !important;
+    width: 100% !important;
+    min-height: 0 !important;
+    margin-inline: 0 !important;
+  }
+  .golden-ticket__layer {
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+}
+/* Keep the mandarin round while restoring its former visual width. */
+.golden-ticket__layer--ticket {
+  scale: 0.9 !important;
 }
