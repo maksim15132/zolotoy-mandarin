@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 208" role="img" aria-labelledby="award-name">
+  <title id="award-name">Золотой мандарин</title>
+  <defs>
+    <linearGradient id="foil" x1="0%" y1="0%" x2="22%" y2="100%">
+      <stop stop-color="#fff3c9"/>
+      <stop offset=".46" stop-color="#f8dda0"/>
+      <stop offset="1" stop-color="#d5aa62"/>
+    </linearGradient>
+    <linearGradient id="fruit" x2="0.85" y2="1">
+      <stop stop-color="#ffe29a"/>
+      <stop offset=".55" stop-color="#ebb34d"/>
+      <stop offset="1" stop-color="#a76724"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#d7ae69">
+    <path d="M170 44h83m94 0h83" opacity=".6"/>
+    <path d="m260 44 3-2 3 2-3 2zm74 0 3-2 3 2-3 2z" fill="#edce8f"/>
+  </g>
+  <g transform="translate(300 44)">
+    <path d="M0-15c-10-6-25 0-25 13 0 14 12 23 25 23S25 12 25-2C25-15 10-21 0-15Z" fill="url(#fruit)"/>
+    <path d="M-1-15c1-8 9-16 23-15-2 8-11 13-21 14m-1 2c-1-5-3-7-6-10" fill="none" stroke="#ecd49a" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-16-5c0-3 2-5 5-7m22 24a21 21 0 0 0 9-12" fill="none" stroke="#ffedbd" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g text-anchor="middle" fill="url(#foil)" font-family="Georgia, 'Times New Roman', serif">
+    <text x="304" y="106" font-size="29" letter-spacing="8">ЗОЛОТОЙ</text>
+    <text x="302" y="179" font-size="78" letter-spacing="3">МАНДАРИН</text>
+  </g>
+</svg>
