@@ -3,14 +3,11 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-        <meta name="theme-color" content="#000000">
+        <meta name="theme-color" content="#07170c">
         <meta name="color-scheme" content="dark">
-        <link rel="preload" as="video" href="https://static.slay-award.ru/922e833b/videos/slay-loader-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
-        <link rel="preload" as="video" href="https://static.slay-award.ru/922e833b/videos/slay-loader.mp4" type="video/mp4" media="(min-width: 48.0625rem)">
         <link rel="prefetch" as="video" href="https://static.slay-award.ru/922e833b/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
         <link rel="prefetch" as="video" href="https://static.slay-award.ru/922e833b/videos/hero.mp4" type="video/mp4" media="(min-width: 48.0625rem)">
-        <script src="https://static.slay-award.ru/922e833b/scripts/preloader-warm.js"></script>
-        <script src="https://static.slay-award.ru/922e833b/scripts/preloader-boot.js"></script>
+        <script src="preloader.js"></script>
         <script src="https://static.slay-award.ru/922e833b/scripts/auth-capture.js"></script>
         <link rel="icon" href="https://static.slay-award.ru/922e833b/favicon.png" type="image/png" sizes="512x512">
         <link rel="apple-touch-icon" href="https://static.slay-award.ru/922e833b/apple-touch-icon.png">
@@ -28,14 +25,9 @@
     <body style="--button-gem-image: url(https://static.slay-award.ru/922e833b/_astro/button-gem.BZs5PKiX.webp); --button-stone-image: url(images/button-stone.BAR7bG2J.webp)">
         <div class="preloader" data-preloader aria-busy="true" aria-live="polite" aria-label="Загрузка">
             <div class="preloader__media">
-                <video class="preloader__video" data-preloader-video muted defaultmuted playsinline webkit-playsinline autoplay loop preload="auto" aria-hidden="true">
-                    <source src="https://static.slay-award.ru/922e833b/videos/slay-loader-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
-                    <source src="https://static.slay-award.ru/922e833b/videos/slay-loader.mp4" type="video/mp4">
-                </video>
-                <img class="preloader__logo" src="images/preloader.snxb.svg" alt="Winline Slay" width="336" height="110" decoding="async" draggable="false">
+                <img class="preloader__logo" src="images/golden-mandarin-wordmark.svg" alt="Золотой мандарин" width="600" height="208" fetchpriority="high">
             </div>
         </div>
-        <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Preloader.astro_astro_type_script_index_0_lang.D59jUeUb.js"></script>
         <header class="header" data-header style="--header-mask-telegram: url('https://static.slay-award.ru/922e833b/_astro/telegram.CCi4ruzF.svg'); --header-mask-vk: url('https://static.slay-award.ru/922e833b/_astro/vk.BGF3hh-x.svg')">
             <nav class="header__nav" aria-label="Основная навигация">
                 <a href="#about" class="header__nav-link">О премии</a>
@@ -95,7 +87,7 @@
                     <h1 class="hero__title" data-reveal>
                         Главная премия<br>11 А класса
                     </h1>
-                    <p class="hero__date" data-reveal="2">XX.12.26</p>
+                    <p class="hero__date" data-reveal="2"><time datetime="2026-12-26">26.12.26</time></p>
                     <a class="button-gem hero__button" href="#audience-nominations" data-hover-video data-reveal="3">
                         <video class="button-gem__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
                             <source src="https://static.slay-award.ru/922e833b/_astro/slay_button_animation_v1_502px_4444.BCSQKfRx.webm" type="video/webm">
@@ -108,29 +100,19 @@
             </section>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Hero.astro_astro_type_script_index_0_lang.CtWhFrMb.js"></script>
             <section class="partners" aria-label="Партнёры">
-                <div class="edge-decor" aria-hidden="true">
-                    <img class="edge-decor__img edge-decor__img--left" src="images/left-2.CHMyUII-.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.15" data-range="36" style="--edge-width: 25rem;">
-                    <img class="edge-decor__img edge-decor__img--right" src="images/stone-new-2.KKu0gIu4.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.15" data-range="36" style="--edge-width: 33rem;">
-                </div>
-                <img class="partners__decor partners__decor--right-below" src="images/stone-new-1.CYLc_4aQ.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36">
                 <ul class="partners__list">
                     <li class="partners__item" hidden>
                         <img class="partners__logo partners__logo--winline" src="images/winline.ClqRlpwq.webp" alt="Winline" width="160" height="40">
                     </li>
                 </ul>
             </section>
-            <section class="legends" id="about" aria-label="Stream Legends" style="--legends-photo-mask: url('https://static.slay-award.ru/922e833b/_astro/photo-mask.BbjKPE01.svg')">
+            <section class="legends" id="about" aria-label="Stream Legends" style="--legends-photo-mask: url('images/photo-mask.BbjKPE01.svg')">
                 <div class="legends__decor" aria-hidden="true">
-                    <img class="home-stone home-stone--legends-br" src="images/stone-new-3.CnJjoB9B.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28">
-                    <img class="legends__decor-img legends__decor-img--tl" src="images/left-1.DzHiA9xG.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.1" data-range="24">
-                    <img class="legends__decor-img legends__decor-img--tr" src="images/right-blur-1.DpKfzUjL.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.12" data-range="28">
-                    <img class="legends__decor-img legends__decor-img--bl" src="images/left-blur-2.CDosu0p1.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.1" data-range="24">
+                    <img class="legends__edge-rock legends__edge-rock--left edge-toy edge-toy--legends-left" src="images/ornament-red-gold-ball.webp" width="921" height="1204" alt="" loading="lazy" decoding="async" aria-hidden="true">
+                    <img class="legends__edge-rock legends__edge-rock--right edge-toy edge-toy--legends-right" src="images/ornament-gold-ribbed-ball.webp" width="929" height="1193" alt="" loading="lazy" decoding="async" aria-hidden="true">
                 </div>
                 <button class="legends__arrow legends__arrow--prev" type="button" aria-label="Предыдущий слайд">
-                    <img class="slider-arrow__fallback" src="images/стрелка влево.PNG" alt="" width="101" height="101">
-                    <video class="slider-arrow__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-                        <source src="https://static.slay-award.ru/922e833b/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm">
-                    </video>
+                    <img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101">
                 </button>
                 <div class="swiper legends__swiper">
                     <div class="swiper-wrapper">
@@ -218,16 +200,14 @@
                     <div class="legends__edge-seal" aria-hidden="true"></div>
                 </div>
                 <button class="legends__arrow legends__arrow--next" type="button" aria-label="Следующий слайд">
-                    <img class="slider-arrow__fallback" src="images/стрелка вправо.PNG" alt="" width="101" height="101">
-                    <video class="slider-arrow__fx slider-arrow__fx--flip" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-                        <source src="https://static.slay-award.ru/922e833b/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm">
-                    </video> 
+                    <img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101"> 
                 </button>
             </section>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/LegendsSlider.astro_astro_type_script_index_0_lang.CY0t8gD1.js"></script>
             <section class="nominations" id="nominations" aria-label="Номинации 2026">
+                <div class="nominations__glows" aria-hidden="true"></div>
                 <div class="edge-decor" aria-hidden="true">
-                    <img class="edge-decor__img edge-decor__img--left" src="images/stone-2-new-2.BvA84Th9.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.15" data-range="36" style="--edge-width: 38rem;">
+                    <img class="edge-decor__img edge-decor__img--left edge-toy edge-toy--nominations-left" src="images/ornament-green-icicle.webp" alt="" width="341" height="1218" loading="lazy" decoding="async" draggable="false" aria-hidden="true">
                     <img class="edge-decor__img edge-decor__img--right" src="images/grass-right-2.CuQynpyr.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.15" data-range="36" style="--edge-width: 25rem;">
                 </div>
                 <img class="nominations__decor nominations__decor--tl" src="images/figma-grass-left-2.hIMkJkCf.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28">
@@ -238,7 +218,6 @@
                     <p class="nominations__text" data-reveal="2">Поддержи любимых кандидатов. Голосуй за лучших в каждой номинации</p>
                 </div>
                 <div class="nominations__slider">
-                    <div class="nominations__fade" aria-hidden="true"></div>
                     <div class="swiper nominations__swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide nominations__slide">
@@ -349,10 +328,7 @@ IRL-СТРИМЕР</p>
                 </div>
                 <div class="nominations__nav">
                     <button class="nominations__arrow nominations__arrow--prev" type="button" aria-label="Предыдущая номинация">
-                        <img class="slider-arrow__fallback" src="images/стрелка влево.PNG" alt="" width="101" height="101">
-                        <video class="slider-arrow__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-                            <source src="https://static.slay-award.ru/922e833b/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm">
-                        </video>
+                        <img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101">
                     </button>
                     <p class="nominations__fraction" aria-live="polite">
                         <span class="nominations__fraction-current" data-nominations-current>01</span>
@@ -360,16 +336,13 @@ IRL-СТРИМЕР</p>
                         <span class="nominations__fraction-total">14</span>
                     </p>
                     <button class="nominations__arrow nominations__arrow--next" type="button" aria-label="Следующая номинация">
-                        <img class="slider-arrow__fallback" src="images/стрелка вправо.PNG" alt="" width="101" height="101">
-                        <video class="slider-arrow__fx slider-arrow__fx--flip" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-                            <source src="https://static.slay-award.ru/922e833b/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm">
-                        </video>
+                        <img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101">
                     </button>
                 </div>
             </section>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Nominations.astro_astro_type_script_index_0_lang.BdZR0KZv.js"></script>
             <section class="nominate" id="audience-nominations" aria-label="Номинации аудитории" data-nominate-cta data-nominate-ids="[1,2,3,4,5,6,7,8,9]" data-manual-nomination-id="14">
-                <img class="home-stone home-stone--nominate-br" src="images/figma-stone-3-new-alt.BKiqhK0W.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28">
+                <img class="home-stone home-stone--nominate-br edge-toy edge-toy--nominate-lower" src="images/ornament-bell-snowflake.webp" alt="" width="850" height="1139" loading="lazy" decoding="async" draggable="false" aria-hidden="true">
                 <div class="nominate__media" aria-hidden="true">
                     <img class="nominate__bg" src="images/Новогодний фон с открыткой и еловыми ветвями.png" width="1920" height="851" alt="" loading="lazy" decoding="async" data-parallax-item data-speed="0.09" data-range="32">
                     <div class="nominate__veil"></div>
@@ -397,30 +370,22 @@ IRL-СТРИМЕР</p>
             </section>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Nominate.astro_astro_type_script_index_0_lang.DY9zFT4Q.js"></script>
             <section class="audience" id="ticket" aria-label="Ждем тебя в офлайне">
-                <img class="audience__decor audience__decor--left" src="images/figma-grass-right-3.-2TTsv-m.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36">
-                <img class="audience__decor audience__decor--right" src="images/grass-right-3-mobile.De-Db1GV.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28">
                 <div class="audience__content">
                     <h2 class="audience__title" data-reveal>
                         <span class="audience__title-line">Ждем тебя</span>
                         <span class="audience__title-line">в офлайне</span>
                     </h2>
                     <p class="audience__text" data-reveal="2">Приходи на мероприятие, чтобы стать свидетелем самых ярких моментов вживую</p>
-                    <!-- <button class="button-gem" type="button" data-hover-video data-yandex-tickets-open="true" data-reveal="3">
-                        <video class="button-gem__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
-                            <source src="https://static.slay-award.ru/922e833b/_astro/slay_button_animation_v1_502px_4444.BCSQKfRx.webm" type="video/webm">
-                        </video>
-                        <span class="button-gem__text"> -->
-       
-      </span>
-                    </button>
                 </div>
-                <div class="audience__media" aria-hidden="true">
-                    <img class="audience__bg" src="images/Зимний двор школы №42.png" sizes="100vw" width="1672" height="941" alt="" loading="lazy" decoding="async" data-parallax-item data-speed="0.09" data-range="32">
+                <div class="venue-scene">
+                    <img class="venue-scene__school" src="images/school-building-cutout.png" width="1774" height="887" alt="Школа №42 с вечерней подсветкой" loading="lazy" decoding="async" draggable="false">
+                    <img class="venue-scene__branch venue-scene__branch--left" src="images/venue-fir-branch-left.png" width="1254" height="1254" alt="" loading="lazy" decoding="async" draggable="false" aria-hidden="true">
+                    <img class="venue-scene__branch venue-scene__branch--right" src="images/venue-fir-branch-right.png" width="1254" height="1254" alt="" loading="lazy" decoding="async" draggable="false" aria-hidden="true">
                 </div>
             </section>
             <section class="golden-ticket" aria-label="Выиграй золотой билет" id="golden-ticket" data-golden-ticket>
                 <img class="golden-ticket__decor golden-ticket__decor--left golden-ticket__decor--desktop" src="images/figma-grass-left-2-alt.y1K-UTv1.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36">
-                <img class="golden-ticket__decor golden-ticket__decor--right golden-ticket__decor--desktop" src="images/figma-stone-3-new.CC0Ssevw.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36">
+                <img class="golden-ticket__decor golden-ticket__decor--right golden-ticket__decor--desktop edge-toy edge-toy--ticket-right" src="images/ornament-pinecone.webp" alt="" width="604" height="1219" loading="lazy" decoding="async" draggable="false" aria-hidden="true">
                 <img class="golden-ticket__decor golden-ticket__decor--left golden-ticket__decor--mobile" src="images/grass-left-2-mobile.CUf0KWar.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36">
                 <img class="golden-ticket__decor golden-ticket__decor--right golden-ticket__decor--mobile" src="images/grass-left-2-mobile-alt.RB35SgGO.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28">
                 <div class="golden-ticket__content">
@@ -456,7 +421,7 @@ IRL-СТРИМЕР</p>
                 </div>
             </section>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/GoldenTicket.astro_astro_type_script_index_0_lang.D-E75f8G.js"></script>
-                        <section class="winners" id="winners" aria-label="Победители 2025" data-winners style="--winner-photo-mask: url('https://static.slay-award.ru/816d01c6/_astro/photo-mask.BbjKPE01.svg')"><div class="edge-decor" aria-hidden="true"><img class="edge-decor__img edge-decor__img--left" src="https://static.slay-award.ru/816d01c6/_astro/stone-2-countdown.CmpMfG5H.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" data-parallax-item data-speed="0.15" data-range="36" style="--edge-width: 20rem;"></div><img class="winners__decor winners__decor--left" src="https://static.slay-award.ru/816d01c6/_astro/stone-2-countdown-mobile.H3ZKIY5c.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.15" data-range="36"><img class="winners__decor winners__decor--right" src="https://static.slay-award.ru/816d01c6/_astro/grass-right-2-countdown-mobile.DdA55q_9.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28"><div class="winners__intro"><h2 class="winners__heading" data-reveal data-winners-heading>Победители премии</h2><div class="winners__years" role="tablist" aria-label="Год премии" data-winners-years><a class="winners__year" href="#winners" role="tab" id="winners-tab-2025" aria-selected="true" aria-controls="winners-panel" data-winners-year="2025" tabindex="0">2025</a></div></div><div class="winners__slider" id="winners-panel" role="tabpanel" aria-labelledby="winners-tab-2025" data-winners-panel><div class="winners__swiper-wrap"><div class="winners__fade" aria-hidden="true"></div><div class="swiper winners__swiper" data-winners-swiper><div class="swiper-wrapper" data-winners-wrapper><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Человек-мем года"><span class="winner-card__category-line">Человек-мем года</span></p><h3 class="winner-card__name" title="Бобырь Владимир">Бобырь Владимир</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Завоз года"><span class="winner-card__category-line">Завоз года</span></p><h3 class="winner-card__name" title="Юрий Анатольевич про биологию">Юрий Анатольевич про биологию</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Стиль года"><span class="winner-card__category-line">Стиль года</span></p><h3 class="winner-card__name" title="Супрунов Кирилл">Супрунов Кирилл</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Помощник года"><span class="winner-card__category-line">Помощник года</span></p><h3 class="winner-card__name" title="Шуклин Максим">Шуклин Максим</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Киберспортсмен года"><span class="winner-card__category-line">Киберспортсмен года</span></p><h3 class="winner-card__name" title="Евдокимов Николай">Евдокимов Николай</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Пара года"><span class="winner-card__category-line">Пара года</span></p><h3 class="winner-card__name" title="Супрунов и Хендель (по мнению класса)">Супрунов и Хендель (по мнению класса)</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Харизма года"><span class="winner-card__category-line">Харизма года</span></p><h3 class="winner-card__name" title="Растворов Антон">Растворов Антон</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Спортсмен года"><span class="winner-card__category-line">Спортсмен года</span></p><h3 class="winner-card__name" title="Бирюков Назар">Бирюков Назар</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Тихоня года"><span class="winner-card__category-line">Тихоня года</span></p><h3 class="winner-card__name" title="Сорокин Иван">Сорокин Иван</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Момент года"><span class="winner-card__category-line">Момент года</span></p><h3 class="winner-card__name" title="Играют в UNO на уроке">Играют в UNO на уроке</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Стикер года"><span class="winner-card__category-line">Стикер года</span></p><h3 class="winner-card__name" title="Медведев всегда">Медведев всегда</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Королева года"><span class="winner-card__category-line">Королева года</span></p><h3 class="winner-card__name" title="Лямина Мария">Лямина Мария</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Король года"><span class="winner-card__category-line">Король года</span></p><h3 class="winner-card__name" title="Романов Сергей">Романов Сергей</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Классный руководитель года"><span class="winner-card__category-line">Классный руководитель года</span></p><h3 class="winner-card__name" title="Ольга Васильевна">Ольга Васильевна</h3></div></article></div></div></div></div><div class="winners__nav"><button class="winners__arrow winners__arrow--prev" type="button" aria-label="Предыдущие победители" data-winners-prev><img class="slider-arrow__fallback" src="images/стрелка влево.PNG" alt="" width="101" height="101"><video class="slider-arrow__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"><source src="https://static.slay-award.ru/816d01c6/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm"></video></button><p class="winners__fraction" aria-live="polite"><span class="winners__fraction-current" data-winners-current>01</span><span class="winners__fraction-sep"> / </span><span class="winners__fraction-total" data-winners-total>16</span></p><button class="winners__arrow winners__arrow--next" type="button" aria-label="Следующие победители" data-winners-next><img class="slider-arrow__fallback" src="images/стрелка вправо.PNG" alt="" width="101" height="101"><video class="slider-arrow__fx slider-arrow__fx--flip" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"><source src="https://static.slay-award.ru/816d01c6/_astro/slay_left_button_animation_v1_202px_4444.tzEaGEk-.webm" type="video/webm"></video></button></div></div></section>
+                        <section class="winners" id="winners" aria-label="Победители 2025" data-winners style="--winner-photo-mask: url('https://static.slay-award.ru/816d01c6/_astro/photo-mask.BbjKPE01.svg')"><div class="edge-decor" aria-hidden="true"><img class="edge-decor__img edge-decor__img--left edge-toy edge-toy--winners-desktop" src="images/ornament-red-gold-ball.webp" alt="" width="921" height="1204" loading="lazy" decoding="async" draggable="false" aria-hidden="true"><img class="winners__decor winners__decor--left edge-toy edge-toy--winners-mobile" src="images/ornament-gold-ribbed-ball.webp" alt="" width="929" height="1193" loading="lazy" decoding="async" draggable="false" aria-hidden="true"></div><img class="winners__decor winners__decor--right" src="https://static.slay-award.ru/816d01c6/_astro/grass-right-2-countdown-mobile.DdA55q_9.webp" alt="" width="480" height="960" loading="lazy" decoding="async" draggable="false" aria-hidden="true" data-parallax-item data-speed="0.12" data-range="28"><div class="winners__intro"><h2 class="winners__heading" data-reveal data-winners-heading>Победители премии</h2><div class="winners__years" role="tablist" aria-label="Год премии" data-winners-years><a class="winners__year" href="#winners" role="tab" id="winners-tab-2025" aria-selected="true" aria-controls="winners-panel" data-winners-year="2025" tabindex="0">2025</a></div></div><div class="winners__slider" id="winners-panel" role="tabpanel" aria-labelledby="winners-tab-2025" data-winners-panel><div class="winners__swiper-wrap"><div class="winners__fade" aria-hidden="true"></div><div class="swiper winners__swiper" data-winners-swiper><div class="swiper-wrapper" data-winners-wrapper><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Человек-мем года"><span class="winner-card__category-line">Человек-мем года</span></p><h3 class="winner-card__name" title="Бобырь Владимир">Бобырь Владимир</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Завоз года"><span class="winner-card__category-line">Завоз года</span></p><h3 class="winner-card__name" title="Юрий Анатольевич про биологию">Юрий Анатольевич про биологию</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Стиль года"><span class="winner-card__category-line">Стиль года</span></p><h3 class="winner-card__name" title="Супрунов Кирилл">Супрунов Кирилл</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Помощник года"><span class="winner-card__category-line">Помощник года</span></p><h3 class="winner-card__name" title="Шуклин Максим">Шуклин Максим</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Киберспортсмен года"><span class="winner-card__category-line">Киберспортсмен года</span></p><h3 class="winner-card__name" title="Евдокимов Николай">Евдокимов Николай</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Пара года"><span class="winner-card__category-line">Пара года</span></p><h3 class="winner-card__name" title="Супрунов и Хендель (по мнению класса)">Супрунов и Хендель (по мнению класса)</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Харизма года"><span class="winner-card__category-line">Харизма года</span></p><h3 class="winner-card__name" title="Растворов Антон">Растворов Антон</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Спортсмен года"><span class="winner-card__category-line">Спортсмен года</span></p><h3 class="winner-card__name" title="Бирюков Назар">Бирюков Назар</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Тихоня года"><span class="winner-card__category-line">Тихоня года</span></p><h3 class="winner-card__name" title="Сорокин Иван">Сорокин Иван</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Момент года"><span class="winner-card__category-line">Момент года</span></p><h3 class="winner-card__name" title="Играют в UNO на уроке">Играют в UNO на уроке</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Стикер года"><span class="winner-card__category-line">Стикер года</span></p><h3 class="winner-card__name" title="Медведев всегда">Медведев всегда</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Королева года"><span class="winner-card__category-line">Королева года</span></p><h3 class="winner-card__name" title="Лямина Мария">Лямина Мария</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Король года"><span class="winner-card__category-line">Король года</span></p><h3 class="winner-card__name" title="Романов Сергей">Романов Сергей</h3></div></article></div><div class="swiper-slide winners__slide"><article class="winner-card"><div class="winner-card__visual"><img class="winner-card__photo" src="images/о%20как.jpg" alt="Тестовое фото для карточек победителей" width="420" height="520" loading="lazy" decoding="async" draggable="false"></div><div class="winner-card__body"><p class="winner-card__category" title="Классный руководитель года"><span class="winner-card__category-line">Классный руководитель года</span></p><h3 class="winner-card__name" title="Ольга Васильевна">Ольга Васильевна</h3></div></article></div></div></div></div><div class="winners__nav"><button class="winners__arrow winners__arrow--prev" type="button" aria-label="Предыдущие победители" data-winners-prev><img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101"></button><p class="winners__fraction" aria-live="polite"><span class="winners__fraction-current" data-winners-current>01</span><span class="winners__fraction-sep"> / </span><span class="winners__fraction-total" data-winners-total>16</span></p><button class="winners__arrow winners__arrow--next" type="button" aria-label="Следующие победители" data-winners-next><img class="slider-arrow__fallback" src="images/gold-chevron.svg" alt="" width="101" height="101"></button></div></div></section>
             <script type="module" src="https://static.slay-award.ru/816d01c6/_astro/Winners.astro_astro_type_script_index_0_lang.Ba1wXiiJ.js"></script>
             <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Countdown.astro_astro_type_script_index_0_lang.IDmIllIM.js"></script>
             <section class="faq" id="faq" aria-label="Вопрос-ответ">
@@ -465,7 +430,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-1" data-faq-trigger>
                             <span class="faq__question-text">Где будет проходить мероприятие?</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-1" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -476,7 +441,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-ticket" data-faq-trigger>
                             <span class="faq__question-text">Билет и документы</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-ticket" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -490,7 +455,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-dress" data-faq-trigger>
                             <span class="faq__question-text">Дресс-код</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-dress" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -503,7 +468,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-security" data-faq-trigger>
                             <span class="faq__question-text">Досмотр и запрещённые предметы</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-security" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -517,7 +482,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-respect" data-faq-trigger>
                             <span class="faq__question-text">Уважение к гостям</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-respect" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -532,7 +497,7 @@ IRL-СТРИМЕР</p>
                     <div class="faq__item" data-faq-item>
                         <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-panel-consequences" data-faq-trigger>
                             <span class="faq__question-text">Если нарушить правила</span>
-                            <img class="faq__star" src="images/IMG_0853.PNG" alt="" width="48" height="48" aria-hidden="true">
+                            <span class="faq__cross" aria-hidden="true"></span>
                         </button>
                         <div class="faq__panel" id="faq-panel-consequences" data-faq-panel role="region">
                             <div class="faq__answer">
@@ -547,6 +512,7 @@ IRL-СТРИМЕР</p>
             </section>
             <script src="faq-accordion.js" defer></script>
         </main>
+        <div class="winter-decor-layer" aria-hidden="true"></div>
         <!-- <button class="ticket-widget" type="button" data-yandex-tickets-open>
             <span class="ticket-widget__frame">
                 <img class="ticket-widget__icon" src="images/ticket.D9goWLwx.webp" alt="" width="23" height="23">
@@ -558,7 +524,7 @@ IRL-СТРИМЕР</p>
             <div class="footer__body">
                 <a href="/" class="footer__brand" aria-label="Санёк X Bet и премия «Золотой мандарин»">
                     <img class="footer__winline" src="images/snline.png" alt="Санёк X Bet" width="304" height="81">
-                    <img class="footer__slay" src="images/golden-mandarin-wordmark.svg" alt="Золотой мандарин" width="760" height="150">
+                    <img class="footer__slay" src="images/golden-mandarin-wordmark.svg" alt="Золотой мандарин" width="600" height="208">
                 </a>
                 <h2 class="footer__title">
                     <span class="footer__title-line">Подписывайся и следи </span>
@@ -574,7 +540,7 @@ IRL-СТРИМЕР</p>
                     <a href="#faq" class="footer__nav-link">Вопрос-ответ</a>
                 </nav>
                 <div class="footer__partners">
-                    <img class="footer__partner footer__partner--metacorp" src="images/metacorp.BVNB_CKq.svg" alt="Metacorp" width="92" height="57">
+                    <img class="footer__partner footer__partner--esports" src="images/esports-logo-transparent.png" alt="Esports.ru" width="512" height="54">
                 </div>
             </div>
             <div class="footer__legal">
@@ -652,7 +618,7 @@ IRL-СТРИМЕР</p>
                             <div data-auth-view="login-email" hidden>
                                 <div class="auth-modal__head">
                                     <button class="auth-modal__back" type="button" data-auth-switch="login" aria-label="Назад">
-                                        <img src="images/стрелка влево.PNG" alt="" width="101" height="101" aria-hidden="true">
+                                        <img src="images/gold-chevron.svg" alt="" width="101" height="101" aria-hidden="true">
                                     </button>
                                     <p class="auth-modal__eyebrow">Аккаунт</p>
                                 </div>
@@ -696,7 +662,7 @@ IRL-СТРИМЕР</p>
                             <div data-auth-view="register" hidden>
                                 <div class="auth-modal__head">
                                     <button class="auth-modal__back" type="button" data-auth-switch="login-email" aria-label="Назад">
-                                        <img src="images/стрелка влево.PNG" alt="" width="101" height="101" aria-hidden="true">
+                                        <img src="images/gold-chevron.svg" alt="" width="101" height="101" aria-hidden="true">
                                     </button>
                                     <p class="auth-modal__eyebrow">Аккаунт</p>
                                 </div>
@@ -741,7 +707,7 @@ IRL-СТРИМЕР</p>
                             <div data-auth-view="forgot" hidden>
                                 <div class="auth-modal__head">
                                     <button class="auth-modal__back" type="button" data-auth-switch="login-email" aria-label="Назад">
-                                        <img src="images/стрелка влево.PNG" alt="" width="101" height="101" aria-hidden="true">
+                                        <img src="images/gold-chevron.svg" alt="" width="101" height="101" aria-hidden="true">
                                     </button>
                                     <p class="auth-modal__eyebrow">Аккаунт</p>
                                 </div>
@@ -1190,7 +1156,9 @@ IRL-СТРИМЕР</p>
         <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Base.astro_astro_type_script_index_1_lang.Bc9h-CUk.js"></script>
         <script type="module" src="https://static.slay-award.ru/922e833b/_astro/Base.astro_astro_type_script_index_2_lang.Qgwu6_c5.js"></script>
         <script src="nominate-copy.js"></script>
+        <script src="winter-decor.js" defer></script>
         <script src="https://static.slay-award.ru/922e833b/scripts/yandex-metrika.js" defer></script>
+        <link rel="stylesheet" href="site-overrides.css">
         <noscript>
             <div>
                 <img src="https://mc.yandex.ru/watch/95759648" style="position:absolute; left:-9999px;" alt="">

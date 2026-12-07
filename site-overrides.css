@@ -1,0 +1,605 @@
+/* Local presentation adjustments for the winter awards page. */
+
+.header {
+  border-bottom: 2px solid #c6a652 !important;
+}
+
+.footer {
+  border-top: 0 !important;
+}
+
+.footer__legal {
+  position: relative !important;
+  z-index: 3;
+  margin-top: -2px !important;
+  border-top: 0 !important;
+}
+
+.footer__legal::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 0 auto !important;
+  height: 2px !important;
+  border: 0 !important;
+  background-color: #c6a652 !important;
+  background-image: none !important;
+}
+
+.footer__body {
+  border-bottom: 0 !important;
+}
+
+.footer__body::after,
+.footer__legal::after {
+  border-color: #c6a652 !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.header__social,
+.footer__social {
+  background-color: #b6a45f !important;
+}
+
+.faq__question {
+  position: relative !important;
+  display: flex !important;
+  padding-left: 0 !important;
+  padding-right: 4.25rem !important;
+}
+
+.faq__cross {
+  position: absolute !important;
+  inset-inline: auto 0.35rem !important;
+  top: 50% !important;
+  width: 3rem !important;
+  height: 3rem !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: transform 260ms cubic-bezier(.2,.7,.2,1) !important;
+}
+
+.faq__cross::before,
+.faq__cross::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  width: 2.4rem !important;
+  height: 3px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+  background: #f3d481 !important;
+  box-shadow: none !important;
+  transform-origin: center !important;
+  transition: transform 260ms cubic-bezier(.2,.7,.2,1) !important;
+}
+
+.faq__cross::before {
+  transform: translate(-50%, -50%) rotate(45deg) !important;
+}
+
+.faq__cross::after {
+  transform: translate(-50%, -50%) rotate(-45deg) !important;
+}
+
+.faq__item.is-open .faq__cross::before,
+.faq__item.is-open .faq__cross::after {
+  transform: translate(-50%, -50%) rotate(0deg) !important;
+  transition: transform 260ms cubic-bezier(.2,.7,.2,1) !important;
+}
+
+.faq {
+  position: relative;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+.faq::after,
+.faq__list::after {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+.faq__item:last-child {
+  border-bottom-width: 2px !important;
+  border-image-source: linear-gradient(90deg, transparent, #b99758 48%, transparent) !important;
+  border-image-slice: 1 !important;
+}
+
+.faq::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  left: clamp(1rem, 6vw, 6rem);
+  top: 22%;
+  width: clamp(12rem, 19vw, 18rem);
+  height: 68%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 34% 22%, rgba(210, 178, 98, 0.18), transparent 3.25rem),
+    radial-gradient(circle at 78% 52%, rgba(210, 178, 98, 0.22) 0 2px, transparent 4px),
+    radial-gradient(circle at 50% 83%, rgba(210, 178, 98, 0.15) 0 2px, transparent 5px);
+}
+
+.faq__title,
+.faq__list {
+  position: relative;
+  z-index: 1;
+}
+
+/* Keep edge decorations inside their sections so the full shapes remain visible. */
+.edge-decor,
+.legends__decor {
+  overflow: visible !important;
+}
+
+.legends__edge-rock {
+  z-index: 3 !important;
+  max-width: min(30vw, 24rem);
+  height: auto !important;
+  object-fit: contain;
+}
+
+.legends {
+  position: relative;
+  z-index: 2;
+  overflow: visible !important;
+  padding-block-start: clamp(2rem, 4vh, 4rem) !important;
+}
+
+.edge-decor__img {
+  width: min(var(--edge-width, 28rem), 34vw) !important;
+  max-width: 34vw;
+  height: auto !important;
+  object-fit: contain;
+}
+
+.edge-decor__img--left,
+.legends__edge-rock--left {
+  left: max(0px, env(safe-area-inset-left)) !important;
+  right: auto !important;
+  object-position: left center;
+}
+
+.edge-decor__img--right,
+.legends__edge-rock--right {
+  right: max(0px, env(safe-area-inset-right)) !important;
+  left: auto !important;
+  object-position: right center;
+}
+
+.legends__edge-rock--right {
+  right: 0 !important;
+  max-width: min(20vw, 16rem) !important;
+}
+
+.home-stone--legends-br {
+  right: 0 !important;
+  max-width: min(20vw, 16rem);
+  height: auto !important;
+  object-fit: contain;
+  transform: none !important;
+}
+
+.legends__decor-img--tr {
+  right: 0 !important;
+}
+
+.legends__decor-img,
+.winners__decor {
+  max-width: min(34vw, 26rem);
+  max-height: 70vh;
+  overflow: visible;
+  object-fit: contain;
+  z-index: 2147483647 !important;
+  clip-path: none !important;
+}
+
+.footer__partner--esports {
+  display: block;
+  width: clamp(10rem, 18vw, 15rem) !important;
+  height: auto !important;
+  mix-blend-mode: normal;
+  object-fit: contain;
+}
+
+.footer__partners {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  grid-column: 1 / -1;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 4.5rem;
+  margin: 2rem auto 0 !important;
+  clear: both;
+}
+
+.footer__nav {
+  margin-bottom: 0 !important;
+}
+
+.nominations {
+  position: relative;
+  z-index: 2;
+  overflow: visible !important;
+  isolation: isolate;
+}
+
+.nominations__glows {
+  position: absolute;
+  z-index: 1;
+  left: clamp(1rem, 3vw, 3.5rem);
+  top: 36%;
+  width: clamp(12rem, 17vw, 17rem);
+  height: 48%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 54% 26%, rgba(210, 178, 98, 0.18), transparent 3.5rem),
+    radial-gradient(circle at 22% 64%, rgba(210, 178, 98, 0.22) 0 2px, transparent 4px),
+    radial-gradient(circle at 78% 78%, rgba(210, 178, 98, 0.14) 0 2px, transparent 5px);
+}
+
+.nominations__intro,
+.nominations__slider {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 48rem) {
+  .home-stone--legends-br {
+    transform: none !important;
+  }
+
+  .edge-decor__img {
+    width: min(var(--edge-width, 12rem), 42vw) !important;
+    max-width: 42vw;
+  }
+
+  .legends__decor-img,
+  .winners__decor {
+    max-width: 42vw;
+    max-height: 40vh;
+  }
+
+  .faq__question {
+    padding-left: 0 !important;
+    padding-right: 3.2rem !important;
+  }
+
+  .faq__cross {
+    inset-inline-end: 0.2rem !important;
+    width: 2.25rem !important;
+    height: 2.25rem !important;
+  }
+
+  .faq__cross::before,
+  .faq__cross::after {
+    width: 1.8rem !important;
+    height: 2px !important;
+  }
+
+}
+
+/* The mobile section art keeps its light at the original position after flakes move out of backgrounds. */
+@media (max-width: 48rem) {
+  .legends {
+    background-position: left 1% top 36%, center !important;
+  }
+}
+
+/* A document layer keeps flakes scattered with the page, outside clipped section art. */
+body {
+  position: relative;
+}
+
+.winter-decor-layer {
+  position: absolute;
+  z-index: 30;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.winter-decor-layer__flake {
+  position: absolute;
+  display: block;
+  width: clamp(2rem, 4.5vw, 4.5rem);
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.winter-decor-layer__flake--left {
+  animation: winter-flake-left 11s ease-in-out infinite;
+}
+
+.winter-decor-layer__flake--right {
+  animation: winter-flake-right 13s ease-in-out infinite -4s;
+}
+
+@keyframes winter-flake-left {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg); }
+  50% { transform: translate3d(0, -8px, 0) rotate(14deg); }
+}
+
+@keyframes winter-flake-right {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(16deg); }
+  50% { transform: translate3d(0, -10px, 0) rotate(-9deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-decor-layer__flake--left,
+  .winter-decor-layer__flake--right {
+    animation: none;
+  }
+}
+
+/* Snowy fir boughs sit behind the original plate decor on narrow screens. */
+@media (max-width: 48rem) {
+  .nominate__media::before {
+    content: "";
+    position: absolute;
+    z-index: 1 !important;
+    inset: 0 !important;
+    height: auto !important;
+    pointer-events: none;
+    background: linear-gradient(180deg, var(--fir) 0%, rgba(var(--fir-rgb), 0.58) 11%, rgba(var(--fir-rgb), 0.12) 28%, transparent 42%), linear-gradient(90deg, rgba(0, 0, 0, 0.1), transparent 25% 75%, rgba(0, 0, 0, 0.1)), url("images/nominate-mobile-fir-background-v2.png") center / cover no-repeat !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+
+  .nominate__veil {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.08), transparent 24% 76%, rgba(0, 0, 0, 0.08)), linear-gradient(180deg, rgba(0, 0, 0, 0.08), transparent 34% 72%, rgba(0, 0, 0, 0.22)) !important;
+  }
+
+  .nominate__bg {
+    display: none !important;
+    z-index: 0;
+  }
+
+  .nominate__veil {
+    z-index: 2;
+  }
+}
+
+/* Keep the school cutout calm while the firs sway at the sides of the scene. */
+.venue-scene__school {
+  transform-origin: 50% 100%;
+  animation: school-gentle-rock 9s ease-in-out infinite;
+  filter: drop-shadow(0 0.25rem 0.65rem rgb(0 0 0 / 22%));
+}
+
+@keyframes school-gentle-rock {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0); }
+  50% { transform: translate3d(0, -0.2rem, 0) rotate(0.12deg); }
+}
+
+.venue-scene {
+  width: 100%;
+  max-width: none;
+}
+
+.venue-scene__school {
+  z-index: 2;
+  left: 50%;
+  width: min(68%, 68rem);
+  bottom: 3%;
+  translate: -50% 0;
+}
+
+.venue-scene__branch {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  width: clamp(14rem, 24vw, 28rem);
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  transform-origin: 12% 94%;
+  animation: venue-branch-sway 5.6s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.venue-scene__branch--left {
+  left: 0;
+}
+
+.venue-scene__branch--right {
+  right: 0;
+  transform-origin: 88% 94%;
+  animation-delay: -2.8s;
+  animation-duration: 6.2s;
+}
+
+@keyframes venue-branch-sway {
+  from { transform: translate3d(0, 0, 0) rotate(-0.6deg); }
+  to { transform: translate3d(0, -0.2rem, 0) rotate(0.6deg); }
+}
+
+@media (max-width: 48rem) {
+  .venue-scene__school {
+    width: 81%;
+  }
+
+  .venue-scene__branch {
+    bottom: 0;
+    width: clamp(7rem, 29vw, 13rem);
+  }
+
+  .venue-scene__branch--left {
+    top: 85%;
+    bottom: auto;
+    left: 0;
+  }
+
+  .venue-scene__branch--right {
+    top: -40%;
+    bottom: auto;
+    right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .venue-scene__school,
+  .venue-scene__branch {
+    animation: none;
+  }
+}
+
+/* Side ornaments are cropped by their own decoration layers, never by page width. */
+.legends__decor,
+.edge-decor {
+  overflow: hidden !important;
+}
+
+.edge-toy {
+  position: absolute !important;
+  z-index: 1 !important;
+  display: block !important;
+  width: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  mix-blend-mode: normal !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  transform: translateX(var(--toy-peek)) rotate(var(--toy-angle)) !important;
+}
+
+.edge-toy--legends-left {
+  --toy-peek: -46%;
+  --toy-angle: 13deg;
+  left: 0 !important;
+  right: auto !important;
+  top: 16% !important;
+  height: clamp(17rem, 39vh, 30rem) !important;
+}
+
+.edge-toy--legends-right {
+  --toy-peek: 46%;
+  --toy-angle: -10deg;
+  right: 0 !important;
+  left: auto !important;
+  top: 45% !important;
+  height: clamp(15rem, 34vh, 26rem) !important;
+}
+
+.edge-toy--nominations-left {
+  --toy-peek: -42%;
+  --toy-angle: -8deg;
+  left: 0 !important;
+  right: auto !important;
+  top: 22% !important;
+  height: clamp(25rem, 53vh, 42rem) !important;
+}
+
+.nominate .edge-toy--nominate-lower {
+  --toy-peek: 47%;
+  --toy-angle: -12deg;
+  display: block !important;
+  right: 0 !important;
+  left: auto !important;
+  bottom: 8% !important;
+  top: auto !important;
+  height: clamp(16rem, 34vh, 25rem) !important;
+}
+
+.edge-toy--ticket-right {
+  --toy-peek: 46%;
+  --toy-angle: 11deg;
+  right: 0 !important;
+  left: auto !important;
+  top: -4% !important;
+  bottom: auto !important;
+  height: clamp(23rem, 48vh, 36rem) !important;
+}
+
+.winners .edge-toy--winners-desktop {
+  --toy-peek: -46%;
+  --toy-angle: -12deg;
+  left: 0 !important;
+  right: auto !important;
+  top: 24% !important;
+  height: clamp(16rem, 32vh, 25rem) !important;
+}
+
+.winners__decor.edge-toy {
+  z-index: 1 !important;
+}
+
+.winners .edge-toy--winners-mobile {
+  display: none !important;
+}
+
+@media (max-width: 48rem) {
+  .legends__decor {
+    z-index: 0 !important;
+  }
+
+  .edge-toy--legends-left {
+    --toy-peek: -50%;
+    height: clamp(10rem, 26vh, 14rem) !important;
+    top: 20% !important;
+  }
+
+  .edge-toy--legends-right {
+    --toy-peek: 50%;
+    height: clamp(9rem, 23vh, 13rem) !important;
+    top: 53% !important;
+  }
+
+  .nominations .edge-decor {
+    display: block !important;
+  }
+
+  .nominations .edge-decor__img--right {
+    display: none !important;
+  }
+
+  .edge-toy--nominations-left {
+    --toy-peek: -40%;
+    height: clamp(13rem, 31vh, 18rem) !important;
+    top: 36% !important;
+  }
+
+  .nominate .edge-toy--nominate-lower {
+    --toy-peek: 48%;
+    height: clamp(11rem, 27vh, 16rem) !important;
+    bottom: 9% !important;
+  }
+
+  .edge-toy--ticket-right {
+    display: none !important;
+  }
+
+  .winners .edge-decor {
+    display: block !important;
+  }
+
+  .winners .edge-toy--winners-desktop {
+    display: none !important;
+  }
+
+  .winners .edge-toy--winners-mobile {
+    --toy-peek: -50%;
+    --toy-angle: -10deg;
+    display: block !important;
+    left: 0 !important;
+    right: auto !important;
+    top: 22% !important;
+    height: clamp(10rem, 27vh, 14rem) !important;
+  }
+}

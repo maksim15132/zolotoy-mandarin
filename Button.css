@@ -6,7 +6,7 @@
     font-display: swap
 }
 
-/* Fade the school photo into the blue section below on desktop too. */
+/* Fade the school photo into the green section below on desktop too. */
 .audience::after {
   content: none !important;
   display: none !important;
@@ -38,9 +38,9 @@
   mask-size: 100% 100% !important;
 }
 
-/* Final footer override: show the photo instead of the flat blue fill. */
+/* Final footer override: show the photo instead of the flat fill. */
 .footer {
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
   background-image: url("images/IMG_0855.PNG") !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
@@ -49,7 +49,7 @@
 
 /* Show the new mountain image behind the footer content. */
 .footer {
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
   background-image: url("images/IMG_0855.PNG") !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
@@ -8067,7 +8067,7 @@ body {
   }
 }
 body {
-  color:#17334a;
+  color:var(--warm-ivory);
   background-color:#000;
   font-family:Old King,
   Georgia,
@@ -8256,7 +8256,7 @@ html.is-preloading .preloader {
   padding:env(safe-area-inset-top,0px) 3rem 0;
   border-style:solid;
   border-width:0 0 2px;
-  color:#17334a;
+  color:var(--warm-ivory);
   background:#000;
   border-image-source:radial-gradient(50% 54950% at 50% -.01%,#d83a4b 0%,#14141900 100%);
   border-image-slice:1;
@@ -8339,7 +8339,7 @@ html.is-preloading .preloader {
   display:flex
 }
 .header__account-name {
-  color:#17334a;
+  color:var(--warm-ivory);
   letter-spacing:.09rem;
   text-transform:uppercase;
   text-overflow:ellipsis;
@@ -8368,7 +8368,7 @@ html.is-preloading .preloader {
   display:flex
 }
 .header__social {
-  background-color:#17334a;
+  background-color:var(--warm-ivory);
   width:1.35rem;
   height:1.35rem;
   transition:background-color .2s;
@@ -11963,7 +11963,7 @@ html.is-header-menu-open body {
   }
 }
 .countdown__label {
-  color:#17334a;
+  color:var(--warm-ivory);
   text-transform:lowercase;
   margin-top:.5rem;
   font-family:Roboto,
@@ -12902,7 +12902,7 @@ html.is-header-menu-open body {
   line-height:1.45
 }
 .ui-kit__type-row--ui-md {
-  color:#17334a;
+  color:var(--warm-ivory);
   font-family:Roboto,
   Arial,
   sans-serif;
@@ -17435,10 +17435,18 @@ button:focus-visible,
 .button-gem:focus-visible {
   outline:none!important
 }
-/* Solid muted blue background */ html,
+/* The same fir green anchors solid surfaces and transparent photo fades. */
+:root {
+  --fir-rgb: 7, 23, 12;
+  --fir: rgb(var(--fir-rgb));
+  --pine-shadow: #050f08;
+  --champagne: #ffe6aa;
+  --warm-ivory: #f4e9cf;
+}
+ html,
 body {
-  background: #6d96b5 !important;
-  background-color: #6d96b5 !important;
+  background: var(--fir) !important;
+  background-color: var(--fir) !important;
   background-image: none !important;
 }
 
@@ -17447,26 +17455,24 @@ body {
   display: none !important;
 }
 
-/* Slider arrows stay on their static image; hover videos are disabled. */
-.legends__arrow .slider-arrow__fx,
-.nominations__arrow .slider-arrow__fx,
-.winners__arrow .slider-arrow__fx {
-  display: none !important;
+/* Share the same double chevron across carousels and back controls. */
+:is(.legends__arrow, .nominations__arrow, .winners__arrow) .slider-arrow__fallback,
+.auth-modal__back img {
+  display: block;
+  width: clamp(24px, 3vw, 42px);
+  height: auto;
+  filter: drop-shadow(0 1px 2px #241809);
+  transition: transform 140ms ease-out;
 }
-.legends__arrow .slider-arrow__fallback,
-.nominations__arrow .slider-arrow__fallback,
-.winners__arrow .slider-arrow__fallback {
-  display: block !important;
+:is(.legends__arrow--next, .nominations__arrow--next, .winners__arrow--next) img {
+  scale: -1 1;
 }
-.legends__arrow .slider-arrow__fallback,
-.nominations__arrow .slider-arrow__fallback,
-.winners__arrow .slider-arrow__fallback {
-  transition: transform 140ms ease-out !important;
+:is(.legends__arrow, .nominations__arrow, .winners__arrow, .auth-modal__back):active img {
+  transform: scale(.9);
 }
-.legends__arrow:active .slider-arrow__fallback,
-.nominations__arrow:active .slider-arrow__fallback,
-.winners__arrow:active .slider-arrow__fallback {
-  transform: scale(.88) !important;
+:is(.legends__arrow, .nominations__arrow, .winners__arrow, .auth-modal__back):focus-visible {
+  outline: 2px solid var(--champagne) !important;
+  outline-offset: -2px;
 }
 
 /* Match the desktop photo fade on mobile at both the top and the bottom. */
@@ -17517,14 +17523,14 @@ body {
   background-color: transparent !important;
   background-image: none !important;
 }
-/* Readable text colors for the muted blue background */ body {
-  color: #17334a;
+/* Readable text colors for the fir green background */ body {
+  color: var(--warm-ivory);
 }
 .header,
 .header__nav-link,
 .header__support,
 .header__account-name {
-  color: #17334a;
+  color: var(--warm-ivory);
 }
 .faq__question-text,
 .faq__answer,
@@ -17533,12 +17539,12 @@ body {
 .winner-card__category,
 .winner-card__name,
 .winners__year:not([aria-selected=true]) {
-  color: #17334a !important;
-  -webkit-text-fill-color: #17334a !important;
+  color: var(--warm-ivory) !important;
+  -webkit-text-fill-color: var(--warm-ivory) !important;
 }
 .winners__year[aria-selected=true] {
-  color: #9f2439 !important;
-  -webkit-text-fill-color: #9f2439 !important;
+  color: #ff654f !important;
+  -webkit-text-fill-color: #ff654f !important;
 }
 /* Blue, red, green and silver accents */ :root {
   --theme-red: #b3001f;
@@ -17637,15 +17643,15 @@ body {
 .footer__social:focus-visible {
   background-color: var(--theme-green) !important;
 }
-/* Solid blue header and matching sign-in preloader background */ .header,
+/* Dark pine header and matching sign-in preloader background */ .header,
 .header__drawer {
-  background: #b0d3ed !important;
-  background-color: #b0d3ed !important;
+  background: var(--pine-shadow) !important;
+  background-color: var(--pine-shadow) !important;
 }
 .preloader {
   isolation: isolate;
-  background: #9abdd7 !important;
-  background-color: #9abdd7 !important;
+  background: var(--pine-shadow) !important;
+  background-color: var(--pine-shadow) !important;
 }
 .preloader__media {
   background: transparent !important;
@@ -17656,26 +17662,20 @@ body {
   mix-blend-mode: screen;
 }
 
-/* Replace black image and carousel fades with the page blue */
+/* Replace black image and carousel fades with the fir green */
 .legends__media:before {
   background: linear-gradient(
     180deg,
-    rgba(109, 150, 181, 0) 0%,
-    rgba(109, 150, 181, 0.4) 42%,
-    rgba(109, 150, 181, 0.9) 100%
+    rgba(var(--fir-rgb), 0) 0%,
+    rgba(var(--fir-rgb), 0.4) 42%,
+    rgba(var(--fir-rgb), 0.9) 100%
   ) !important;
 }
-.nominations__fade {
-  background-image: linear-gradient(
-    90deg,
-    #6d96b5 0%,
-    rgba(109, 150, 181, 0.75) 2%,
-    rgba(109, 150, 181, 0.35) 5%,
-    transparent 11% 89%,
-    rgba(109, 150, 181, 0.35) 95%,
-    rgba(109, 150, 181, 0.75) 98%,
-    #6d96b5 100%
-  ) !important;
+/* Fade the slides themselves so the section lighting stays continuous. */
+@media (min-width: 48.0625rem) {
+  .nominations__swiper {
+    mask-image: linear-gradient(90deg, transparent, #000 10% 90%, transparent);
+  }
 }
 /* Higher-contrast type and tighter transition into nominations */
 .hero__title {
@@ -17703,8 +17703,8 @@ body {
 .faq__answer,
 .faq__subtitle,
 .faq__bullets {
-  color: #17334a !important;
-  -webkit-text-fill-color: #17334a !important;
+  color: var(--warm-ivory) !important;
+  -webkit-text-fill-color: var(--warm-ivory) !important;
 }
 .nominations {
   padding-top: 7rem !important;
@@ -17737,21 +17737,21 @@ body {
   }
 }
 
-/* Blend winner slider edges into the muted blue page background */
+/* Blend winner slider edges into the fir green page background */
 .winners__fade {
   background-image: linear-gradient(
     90deg,
-    #6d96b5 0%,
-    rgba(109, 150, 181, 0.75) 2%,
-    rgba(109, 150, 181, 0.35) 5%,
+    var(--fir) 0%,
+    rgba(var(--fir-rgb), 0.75) 2%,
+    rgba(var(--fir-rgb), 0.35) 5%,
     transparent 11% 89%,
-    rgba(109, 150, 181, 0.35) 95%,
-    rgba(109, 150, 181, 0.75) 98%,
-    #6d96b5 100%
+    rgba(var(--fir-rgb), 0.35) 95%,
+    rgba(var(--fir-rgb), 0.75) 98%,
+    var(--fir) 100%
   ) !important;
 }
 
-/* Fade the audience photo from the page blue into its darker winter sky */
+/* Fade the audience photo from the fir green into its darker winter sky */
 .audience__media {
   position: relative;
 }
@@ -17766,11 +17766,11 @@ body {
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    #6d96b5 0%,
-    rgba(109, 150, 181, 0.94) 24%,
-    rgba(109, 150, 181, 0.72) 48%,
-    rgba(109, 150, 181, 0.34) 74%,
-    rgba(109, 150, 181, 0) 100%
+    var(--fir) 0%,
+    rgba(var(--fir-rgb), 0.94) 24%,
+    rgba(var(--fir-rgb), 0.72) 48%,
+    rgba(var(--fir-rgb), 0.34) 74%,
+    rgba(var(--fir-rgb), 0) 100%
   );
 }
 @media (max-width: 48rem) {
@@ -17778,10 +17778,10 @@ body {
     height: 13rem;
   }
 }
-/* Keep the blue transition continuous when the audience photo moves on parallax */
+/* Keep the green transition continuous when the audience photo moves on parallax */
 .audience__media {
   isolation: isolate;
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
 }
 .audience__media .audience__bg {
   position: relative;
@@ -17791,18 +17791,18 @@ body {
   z-index: 1;
   background: linear-gradient(
     180deg,
-    #6d96b5 0%,
-    #6d96b5 14%,
-    rgba(109, 150, 181, 0.9) 34%,
-    rgba(109, 150, 181, 0.62) 58%,
-    rgba(109, 150, 181, 0.28) 80%,
-    rgba(109, 150, 181, 0) 100%
+    var(--fir) 0%,
+    var(--fir) 14%,
+    rgba(var(--fir-rgb), 0.9) 34%,
+    rgba(var(--fir-rgb), 0.62) 58%,
+    rgba(var(--fir-rgb), 0.28) 80%,
+    rgba(var(--fir-rgb), 0) 100%
   );
 }
-/* Fade the top of the audience photo into a solid blue section, with no black seam */
+/* Fade the top of the audience photo into a solid green section, with no black seam */
 .audience {
-  background: #6d96b5 !important;
-  background-color: #6d96b5 !important;
+  background: var(--fir) !important;
+  background-color: var(--fir) !important;
 }
 .audience__media::before {
   content: none !important;
@@ -17826,7 +17826,7 @@ body {
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
 }
-/* Lower the audience photo slightly so the heading has more blue space */
+/* Lower the audience photo slightly so the heading has more breathing room */
 .audience__media {
   margin-top: -2% !important;
 }
@@ -17834,8 +17834,8 @@ body {
 .nominations__text,
 .audience__text,
 .golden-ticket__text {
-  color: #17334a !important;
-  -webkit-text-fill-color: #17334a !important;
+  color: var(--warm-ivory) !important;
+  -webkit-text-fill-color: var(--warm-ivory) !important;
 }
 /* White titles for the offline and golden-ticket sections */
 .audience__title,
@@ -17847,9 +17847,9 @@ body {
   background-clip: border-box !important;
   text-shadow: 0 2px 10px rgba(16, 43, 64, 0.35);
 }
-/* Extend the audience-nomination photo to the section edge and fade it into page blue */
+/* Extend the audience-nomination photo to the section edge and fade it into fir green */
 .nominate {
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
 }
 .nominate__bg {
   height: 148% !important;
@@ -17861,10 +17861,10 @@ body {
   height: clamp(9rem, 14vw, 13rem) !important;
   background: linear-gradient(
     180deg,
-    rgba(109, 150, 181, 0) 0%,
-    rgba(109, 150, 181, 0.18) 30%,
-    rgba(109, 150, 181, 0.58) 68%,
-    #6d96b5 100%
+    rgba(var(--fir-rgb), 0) 0%,
+    rgba(var(--fir-rgb), 0.18) 30%,
+    rgba(var(--fir-rgb), 0.58) 68%,
+    var(--fir) 100%
   ) !important;
 }
 /* Fade into the audience-nomination photo from the nominations section above */
@@ -17879,26 +17879,26 @@ body {
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    #6d96b5 0%,
-    rgba(109, 150, 181, 0.88) 24%,
-    rgba(109, 150, 181, 0.58) 52%,
-    rgba(109, 150, 181, 0.22) 78%,
-    rgba(109, 150, 181, 0) 100%
+    var(--fir) 0%,
+    rgba(var(--fir-rgb), 0.88) 24%,
+    rgba(var(--fir-rgb), 0.58) 52%,
+    rgba(var(--fir-rgb), 0.22) 78%,
+    rgba(var(--fir-rgb), 0) 100%
   );
 }
-/* Hide the active-slide radial glow on phones; it reads as a dark oval on blue */
+/* Hide the active-slide radial glow on phones; it reads as a dark oval on green */
 @media (max-width: 48rem) {
   .nominations__glow {
     display: none !important;
   }
 }
 
-/* Apply a rich red gradient to headings while keeping the dated hero title white */
+/* Champagne headings over the dark forest background. */
 :is(h1, h2, h3, h4, h5, h6):not(.hero__title),
 .nominations__title {
   color: transparent !important;
   -webkit-text-fill-color: transparent !important;
-  background: linear-gradient(180deg, #f2f5f7 0%, #b9c9d6 100%) !important;
+  background: linear-gradient(180deg, #fff2c9 0%, #eac780 100%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
 }
@@ -17915,18 +17915,18 @@ body {
     padding-bottom: calc(.25rem + 1px) !important;
   }
 
-  /* Keep the mobile photo fades continuous without hard blue bands. */
+  /* Keep the mobile photo fades continuous without hard bands. */
   .nominate__media::before {
     top: -3px !important;
     height: calc(clamp(9rem, 14vw, 13rem) + 3px) !important;
     background: linear-gradient(
       180deg,
-      #6d96b5 0,
-      rgba(109, 150, 181, 0.94) 3%,
-      rgba(109, 150, 181, 0.78) 22%,
-      rgba(109, 150, 181, 0.48) 52%,
-      rgba(109, 150, 181, 0.16) 80%,
-      rgba(109, 150, 181, 0) 100%
+      var(--fir) 0,
+      rgba(var(--fir-rgb), 0.94) 3%,
+      rgba(var(--fir-rgb), 0.78) 22%,
+      rgba(var(--fir-rgb), 0.48) 52%,
+      rgba(var(--fir-rgb), 0.16) 80%,
+      rgba(var(--fir-rgb), 0) 100%
     ) !important;
   }
   .nominate__media::after {
@@ -17963,16 +17963,16 @@ body {
     ) !important;
   }
 
-  /* Fade the school photo into the blue section below instead of a black band. */
+  /* Fade the school photo into the green section below instead of a black band. */
   .audience::after {
     bottom: 0 !important;
     height: clamp(8rem, 14vw, 13rem) !important;
     background: linear-gradient(
       180deg,
-      rgba(109, 150, 181, 0) 0%,
-      rgba(109, 150, 181, 0.3) 42%,
-      rgba(109, 150, 181, 0.72) 72%,
-      #6d96b5 100%
+      rgba(var(--fir-rgb), 0) 0%,
+      rgba(var(--fir-rgb), 0.3) 42%,
+      rgba(var(--fir-rgb), 0.72) 72%,
+      var(--fir) 100%
     ) !important;
   }
 
@@ -18024,7 +18024,7 @@ body {
 
 /* Ensure the footer photo wins over earlier background resets. */
 .footer {
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
   background-image: url('images/IMG_0855.PNG') !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
@@ -18037,24 +18037,24 @@ body {
 /* Keep the FAQ area clear; the footer photo begins only after the final question. */
 .faq {
   margin-bottom: 0 !important;
-  background-color: #6d96b5 !important;
+  background-color: var(--fir) !important;
 }
 
-/* Fade the footer mountain image in from the page blue at its top edge. */
+/* Fade the footer mountain image in from the fir green at its top edge. */
 .footer::before {
   content: "" !important;
   display: block !important;
   height: clamp(9rem, 18vw, 18rem) !important;
   background: linear-gradient(
     180deg,
-    #6d96b5 0%,
-    rgba(109, 150, 181, 0.88) 28%,
-    rgba(109, 150, 181, 0.48) 64%,
-    rgba(109, 150, 181, 0) 100%
+    var(--fir) 0%,
+    rgba(var(--fir-rgb), 0.88) 28%,
+    rgba(var(--fir-rgb), 0.48) 64%,
+    rgba(var(--fir-rgb), 0) 100%
   ) !important;
 }
 
-/* Light silver copy remains readable over the snowy photo. */
+/* Warm ivory copy remains readable over the snowy photo. */
 .faq__question-text,
 .faq__answer,
 .faq__subtitle,
@@ -18064,8 +18064,8 @@ body {
 .footer__copy,
 .footer__copy-mark,
 .footer__credit {
-  color: #edf2f6 !important;
-  -webkit-text-fill-color: #edf2f6 !important;
+  color: var(--warm-ivory) !important;
+  -webkit-text-fill-color: var(--warm-ivory) !important;
 }
 
 /* Recolor the Metacorp mark to white. */
@@ -18128,4 +18128,220 @@ body {
 /* Keep the mandarin round while restoring its former visual width. */
 .golden-ticket__layer--ticket {
   scale: 0.9 !important;
+}
+
+/* The textured field meets the same solid green at its top and bottom edges. */
+.main {
+  --night-field: url("images/winter-atmosphere.webp");
+  --winter-lights: url("images/winter-lights.svg");
+}
+.partners:not(:has(.partners__item:not([hidden]))) {
+  display: none;
+}
+.legends__edge-rock {
+  position: absolute;
+  top: 0;
+  width: auto;
+  height: min(45%, 29rem);
+  max-width: 22%;
+  object-fit: contain;
+  pointer-events: none;
+}
+.legends__edge-rock--left {
+  left: 0;
+  object-position: left center;
+}
+.legends__edge-rock--right {
+  right: 0;
+  object-position: right center;
+}
+.legends, .nominations, .golden-ticket, .winners {
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+  -webkit-clip-path: none;
+  clip-path: none;
+}
+.legends, .winners {
+  background-image: var(--winter-lights), var(--night-field) !important;
+  background-position: left 7% top 40%, center;
+  background-size: clamp(8rem, 19vw, 22rem) auto, 100% 100%;
+  background-repeat: no-repeat;
+}
+.nominations, .golden-ticket, .faq {
+  background-image: var(--winter-lights), var(--night-field) !important;
+  background-size: clamp(9rem, 24vw, 27rem) auto, 100% 100%;
+  background-position: right 2% center, center;
+  background-repeat: no-repeat;
+}
+.golden-ticket {
+  background-position: right 2% center, center;
+}
+.winners {
+  background-position: right 3% bottom 15%, center;
+}
+.legends__media::before, .winners__fade {
+  display: none;
+}
+.legends__picture {
+  mask-image: linear-gradient(to bottom, transparent, #000 21% 65%, transparent);
+}
+@media (min-width: 48.0625rem) {
+  .winners__swiper {
+    mask-image: linear-gradient(90deg, transparent, #000 9% 91%, transparent);
+  }
+}
+.hero::after {
+  background: linear-gradient(transparent, var(--fir));
+}
+.footer {
+  background-image: linear-gradient(to bottom, #05140c26, #05140c9e 58%, #05140c7a),
+    url("images/IMG_0855.PNG") !important;
+  background-blend-mode: normal, luminosity;
+  background-color: #123722 !important;
+}
+.header::after {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b99758, transparent);
+}
+.header, .header__drawer, .faq__item {
+  border-image-source: linear-gradient(90deg, transparent, #b99758 48%, transparent);
+}
+.header__drawer-link, .header__nav-link:hover, .header__support:hover,
+.header__account-name:hover, .header__nav-link:focus-visible {
+  color: var(--champagne);
+}
+.header__menu-bar {
+  background: var(--champagne);
+}
+.nominations__fraction, .winners__fraction {
+  color: #ff654f;
+}
+.nominations__fraction-sep, .nominations__fraction-total,
+.winners__fraction-sep, .winners__fraction-total {
+  color: var(--champagne);
+}
+.faq {
+  max-width: none;
+}
+.faq__list {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+@media (max-width: 48rem) {
+  :is(.legends__arrow, .nominations__arrow, .winners__arrow) {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .legends {
+    background-position: left 3% bottom 14%, right 4% bottom 24%, left 1% top 36%, center;
+  }
+}
+
+
+.header, .header__drawer {
+  background: #0c2517 !important;
+}
+.preloader__logo, .footer__slay {
+  position: static;
+  width: min(29rem, 82vw);
+  max-width: 100%;
+  height: auto;
+  transform: none;
+}
+.preloader__media {
+  width: min(28rem, 80vw);
+}
+.preloader__logo {
+  width: 100%;
+}
+.faq__cross {
+  position: relative;
+  flex: none;
+  width: clamp(20px, 1.8vw, 29px);
+  aspect-ratio: 1;
+}
+.faq__cross::before, .faq__cross::after {
+  content: "";
+  position: absolute;
+  inset: 42% 0;
+  background: linear-gradient(#fff0ba, #e1b45e);
+  clip-path: polygon(0 50%, 10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%);
+  transform: rotate(45deg);
+  transition: transform .24s ease;
+}
+.faq__cross::after {
+  transform: rotate(-45deg);
+}
+.faq__question[aria-expanded="true"] .faq__cross::before,
+.faq__question[aria-expanded="true"] .faq__cross::after {
+  transform: rotate(0);
+}
+.audience__content {
+  padding-bottom: 0;
+}
+.venue-scene {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 96rem);
+  aspect-ratio: 2.7;
+  margin: clamp(1.75rem, 4vw, 4rem) auto 0;
+}
+.venue-scene::before {
+  content: "";
+  position: absolute;
+  inset: auto 4% 0;
+  height: 12%;
+  background: radial-gradient(ellipse, #020a06a8 0%, transparent 70%);
+}
+.venue-scene__school {
+  position: absolute;
+  bottom: 3%;
+  left: 16%;
+  width: 68%;
+  height: auto;
+}
+.venue-scene__tree {
+  position: absolute;
+  width: auto;
+  height: 87%;
+  bottom: 3%;
+  transform-origin: 50% 98%;
+  animation: spruce-sway 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+.venue-scene__tree--left {
+  left: 0;
+}
+.venue-scene__tree--right {
+  right: 0;
+  height: 75%;
+  scale: -1 1;
+  animation-duration: 9.5s;
+  animation-delay: -4s;
+}
+@keyframes spruce-sway {
+  from { transform: rotate(-1.3deg); }
+  to { transform: rotate(1.1deg); }
+}
+@media (max-width: 48rem) {
+  .venue-scene {
+    aspect-ratio: 2.12;
+  }
+  .venue-scene__school {
+    left: 9.5%;
+    width: 81%;
+  }
+  .venue-scene__tree--left {
+    left: -1%;
+    height: 68%;
+  }
+  .venue-scene__tree--right {
+    right: -1%;
+    height: 58%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .venue-scene__tree { animation: none; }
+  .faq__cross::before, .faq__cross::after { transition: none; }
 }
