@@ -73,7 +73,11 @@
     const bodyRect = document.body.getBoundingClientRect();
     const bodyTop = bodyRect.top + window.scrollY;
     const bodyLeft = bodyRect.left + window.scrollX;
-    layer.style.height = `${Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)}px`;
+    const contentBottom = Array.from(document.body.children).reduce((bottom, child) => {
+      if (child === layer || getComputedStyle(child).position === "fixed") return bottom;
+      return Math.max(bottom, child.getBoundingClientRect().bottom + window.scrollY);
+    }, window.innerHeight);
+    layer.style.height = `${contentBottom}px`;
 
     for (const flake of flakes) {
       const bounds = flake.section.getBoundingClientRect();

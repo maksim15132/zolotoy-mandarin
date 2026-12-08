@@ -379,7 +379,7 @@ body {
 .venue-scene__school {
   transform-origin: 50% 100%;
   animation: school-gentle-rock 9s ease-in-out infinite;
-  filter: drop-shadow(0 0.25rem 0.65rem rgb(0 0 0 / 22%));
+  filter: saturate(0.94) brightness(0.98) drop-shadow(0 0 0.55rem rgba(7, 23, 12, 0.5)) drop-shadow(0 0.25rem 0.65rem rgb(0 0 0 / 22%));
 }
 
 @keyframes school-gentle-rock {
@@ -603,3 +603,104 @@ body {
     height: clamp(10rem, 27vh, 14rem) !important;
   }
 }
+
+/* Small layout corrections requested for desktop and mobile. */
+@media (min-width: 48.0625rem) {
+  .nominate .edge-toy--nominate-lower {
+    display: none !important;
+  }
+
+  .audience .edge-toy--audience-bell {
+    display: block !important;
+    top: 26% !important;
+    right: 0 !important;
+    bottom: auto !important;
+    left: auto !important;
+    height: clamp(13rem, 28vh, 20rem) !important;
+    --toy-peek: 48%;
+    --toy-angle: -12deg;
+  }
+
+  .venue-scene {
+    margin-top: clamp(-9rem, -8vw, -5rem) !important;
+  }
+}
+
+@media (max-width: 48rem) {
+  .winners .winner-card {
+    max-width: min(19rem, 88vw) !important;
+    gap: 0.35rem !important;
+  }
+
+  .winners .winner-card__visual {
+    max-width: 19rem !important;
+  }
+
+  .winners .winner-card__body {
+    gap: 0.65rem !important;
+    margin-top: 0 !important;
+  }
+
+  .nominate__content {
+    top: clamp(2.5rem, 6vh, 3.25rem) !important;
+  }
+
+  .nominate__title {
+    font-size: 2rem !important;
+    filter: drop-shadow(0 0 0.35rem rgba(255, 190, 96, 0.46)) drop-shadow(0 0 0.85rem rgba(255, 120, 50, 0.18));
+  }
+
+  .audience {
+    padding-bottom: 0 !important;
+    z-index: auto !important;
+  }
+
+  .audience .edge-toy--audience-bell {
+    display: none !important;
+  }
+
+  .venue-scene__branch--left {
+    top: 60% !important;
+    z-index: 3 !important;
+  }
+
+  .winners {
+    padding-top: 6rem !important;
+    overflow: visible !important;
+  }
+
+  .winners__decor--right {
+    overflow: visible !important;
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+  }
+
+  .edge-toy--nominations-left-mobile {
+    display: none !important;
+    top: auto !important;
+    bottom: 0 !important;
+  }
+
+  .edge-toy--nominations-left-desktop {
+    display: none !important;
+  }
+}
+
+@media (min-width: 48.0625rem) {
+  .edge-toy--nominations-left-desktop {
+    display: none !important;
+  }
+}
+
+@media (min-width: 48.0625rem) {
+  .edge-toy--nominations-left-mobile {
+    display: none !important;
+  }
+}
+
+/* Keep the page-wide snow layer aligned to real content, not its own scroll height. */
+.winter-decor-layer {
+  height: auto !important;
+  bottom: 0;
+}
+
