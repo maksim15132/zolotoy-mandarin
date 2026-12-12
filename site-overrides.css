@@ -704,3 +704,33 @@ body {
   bottom: 0;
 }
 
+
+.header__home {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-inline: -10px;
+  color: inherit;
+  border-radius: 50%;
+}
+
+@media (max-width: 48rem) {
+  .header__home:hover,
+  .header__home:active,
+  .header__home:focus-visible {
+    background: rgb(255 255 255 / 10%);
+  }
+
+  .header .header__nav {
+    position: absolute;
+    left: 1rem;
+    top: calc(50% + env(safe-area-inset-top, 0px) / 2);
+    transform: translateY(-50%);
+    display: flex;
+  }
+
+  .header__nav .header__nav-link {
+    display: none;
+  }
+}

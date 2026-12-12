@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" id="top">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
         <meta name="theme-color" content="#07170c">
         <meta name="color-scheme" content="dark">
-        <link rel="prefetch" as="video" href="https://static.slay-award.ru/922e833b/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
-        <link rel="prefetch" as="video" href="https://static.slay-award.ru/922e833b/videos/hero.mp4" type="video/mp4" media="(min-width: 48.0625rem)">
         <script src="preloader.js"></script>
         <script src="https://static.slay-award.ru/922e833b/scripts/auth-capture.js"></script>
         <link rel="icon" href="https://static.slay-award.ru/922e833b/favicon.png" type="image/png" sizes="512x512">
@@ -30,6 +28,11 @@
         </div>
         <header class="header" data-header style="--header-mask-telegram: url('https://static.slay-award.ru/922e833b/_astro/telegram.CCi4ruzF.svg'); --header-mask-vk: url('https://static.slay-award.ru/922e833b/_astro/vk.BGF3hh-x.svg')">
             <nav class="header__nav" aria-label="Основная навигация">
+                <a class="header__home" href="#top" aria-label="Домой" title="Домой">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M3 10 12 2.5 21 10v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/>
+                  </svg>
+                </a>
                 <a href="#about" class="header__nav-link">О премии</a>
                 <a href="#nominations" class="header__nav-link">Номинации</a>
                 <a href="#faq" class="header__nav-link">Вопрос-ответ</a>
@@ -77,10 +80,10 @@
         <main class="main">
             <section class="hero" aria-label="Главный экран">
                 <div class="hero__media" aria-hidden="true">
-                    <img class="hero__image" src="images/hero-2560.CvykKcKc.webp" srcset="images/hero-1280.CwKihRZf.webp 1280w, images/hero-2560.CvykKcKc.webp 2560w" sizes="100vw" width="1920" height="1080" alt="" loading="eager" fetchpriority="high" decoding="async">
-                    <video class="hero__video" poster="images/hero-2560.CvykKcKc.webp" muted defaultmuted loop playsinline webkit-playsinline autoplay preload="auto">
-                        <source src="https://static.slay-award.ru/922e833b/videos/hero-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
-                        <source src="https://static.slay-award.ru/922e833b/videos/hero.mp4" type="video/mp4">
+                    <img class="hero__image" src="images/mandarin-poster.webp" width="1280" height="720" alt="" loading="eager" fetchpriority="high" decoding="async">
+                    <video class="hero__video" poster="images/mandarin-poster.webp" muted defaultmuted loop playsinline webkit-playsinline autoplay preload="auto">
+                        <source src="video/mandarin-mobile.mp4" type="video/mp4" media="(max-width: 48rem)">
+                        <source src="video/mandarin-desktop.mp4" type="video/mp4">
                     </video>
                 </div>
                 <div class="hero__content">
@@ -88,7 +91,7 @@
                         Главная премия<br>11 А класса
                     </h1>
                     <p class="hero__date" data-reveal="2"><time datetime="2026-12-26">26.12.26</time></p>
-                    <a class="button-gem hero__button" href="#audience-nominations" data-hover-video data-reveal="3">
+                    <a class="button-gem hero__button" href="https://golden-mandarin-voting.sshuklin922.workers.dev/" data-hover-video data-reveal="3">
                         <video class="button-gem__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
                             <source src="video/slay_button_animation_v1_502px_4444.BCSQKfRx.webm" type="video/webm">
                         </video>
@@ -359,7 +362,7 @@ IRL-СТРИМЕР</p>
                         <span class="nominate__title-line">началось</span>
                     </h2>
                     <p class="nominate__text" data-nominate-cta-text data-reveal="2">Выбери своих номинантов в каждой номинации, ведь именно здесь аудитория решит кто же станет победителем на этот раз.</p>
-                    <a class="button-gem" href="#nominate" data-hover-video data-nominate-open="true" data-nominate-cta-button="true" data-reveal="3">
+                    <a class="button-gem" href="https://golden-mandarin-voting.sshuklin922.workers.dev/" data-hover-video data-nominate-cta-button="true" data-reveal="3">
                         <video class="button-gem__fx" data-hover-video-el muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true" tabindex="-1">
                             <source src="video/slay_button_animation_v1_502px_4444.BCSQKfRx.webm" type="video/webm">
                         </video>
