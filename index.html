@@ -19,6 +19,7 @@
         
         
     <link rel="stylesheet" href="Button.css">
+    <link rel="stylesheet" href="site-overrides.css?v=20261212-2">
 </head>
     <body style="--button-gem-image: url(images/button-gem.BZs5PKiX.webp); --button-stone-image: url(images/button-stone.BAR7bG2J.webp)">
         <div class="preloader" data-preloader aria-busy="true" aria-live="polite" aria-label="Загрузка">
@@ -61,6 +62,7 @@
                 <nav class="header__drawer-nav" aria-label="Мобильная навигация">
                     <a href="#about" class="header__drawer-link" data-header-drawer-link>О премии</a>
                     <a href="#nominations" class="header__drawer-link" data-header-drawer-link>Номинации</a>
+                    <a href="https://golden-mandarin-voting.sshuklin922.workers.dev/" class="header__drawer-link header__vote" data-header-drawer-link>Голосование</a>
                     <a href="#faq" class="header__drawer-link" data-header-drawer-link>Вопрос-ответ</a>
                     <a class="header__drawer-link" href="/account" data-header-drawer-link data-auth-account hidden>Аккаунт</a>
                     <a class="header__drawer-link" href="#auth" data-header-drawer-link data-auth-guest>Войти</a>
@@ -1346,7 +1348,47 @@ IRL-СТРИМЕР</p>
         <script src="nominate-copy.js"></script>
         <script src="winter-decor.js" defer></script>
         <script src="https://static.slay-award.ru/922e833b/scripts/yandex-metrika.js" defer></script>
-        <link rel="stylesheet" href="site-overrides.css">
+        <script type="module">
+          // The original sliders initialise their layout from the first viewport.
+          const landscape = matchMedia('(orientation: landscape) and (max-height: 540px) and (max-width: 1100px)');
+          const mobile = matchMedia('(max-width: 48rem)');
+          const fourCards = matchMedia('(min-width: 760px)');
+          const gallery = document.querySelector('[data-winners-swiper]');
+          const about = document.querySelector('.legends__swiper');
+          const menu = document.querySelector('[data-header-menu]');
+
+          function syncLayout() {
+            if (!landscape.matches && !mobile.matches && menu.getAttribute('aria-expanded') === 'true') menu.click();
+            const slider = about.swiper;
+            if (slider) {
+              slider.params.autoHeight = mobile.matches && !landscape.matches;
+              slider.wrapperEl.style.removeProperty('height');
+              slider.update();
+              if (slider.params.autoHeight) slider.updateAutoHeight(0);
+            }
+            const winners = gallery.swiper;
+            if (!winners) return;
+            const params = winners.params;
+            if (landscape.matches) {
+              params.breakpoints = undefined;
+              params.slidesPerView = fourCards.matches ? 4 : 3;
+              params.spaceBetween = 10;
+              params.centeredSlides = false;
+            } else {
+              if (params.breakpoints) return;
+              const original = winners.originalParams;
+              for (const key of ['breakpoints', 'slidesPerView', 'spaceBetween', 'centeredSlides']) {
+                params[key] = original[key];
+              }
+              winners.currentBreakpoint = undefined;
+            }
+            winners.update();
+          }
+          for (const query of [landscape, mobile, fourCards]) {
+            query.addEventListener('change', () => requestAnimationFrame(syncLayout));
+          }
+          requestAnimationFrame(syncLayout);
+        </script>
         <noscript>
             <div>
                 <img src="https://mc.yandex.ru/watch/95759648" style="position:absolute; left:-9999px;" alt="">

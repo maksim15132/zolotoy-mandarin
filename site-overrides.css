@@ -734,3 +734,180 @@ body {
     display: none;
   }
 }
+
+/* Touch devices use the transparent gem. iOS can draw WebM alpha as black. */
+@media (hover: none), (pointer: coarse), (max-width: 48rem),
+       (orientation: landscape) and (max-height: 540px) and (max-width: 1100px) {
+  .button-gem[data-hover-video] .button-gem__fx { display: none !important; }
+  .button-gem[data-hover-video]::before {
+    display: block !important;
+    background: var(--button-gem-image) center / 100% 100% no-repeat;
+  }
+  .hero .hero__button, .nominate [data-nominate-cta-button] {
+    width: min(76vw, 260px);
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    min-height: 48px;
+    aspect-ratio: 512 / 121;
+    padding: 0 14px;
+    flex: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .hero .hero__button .button-gem__text, .nominate .button-gem__text { font-size: clamp(15px, 4vw, 17px); }
+  .hero .hero__button[data-reveal] { opacity: 1; transform: none; visibility: visible; }
+  .button-gem:active::before { filter: brightness(1.2); transform: scale(.98); }
+  .header__drawer { overflow-y: auto; overscroll-behavior: contain; }
+  .header__drawer-nav { gap: 6px; }
+  .header__drawer-link:not([hidden]):not([data-auth-guest]) {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .header__vote { color: #ffdc81; }
+  .header__menu { width: 44px; height: 44px; }
+  .header__aside { top: calc(50% + env(safe-area-inset-top, 0px) / 2); }
+}
+
+@media (orientation: portrait) and (max-width: 48rem) {
+  .hero { height: clamp(500px, 100svh, 680px); min-height: 0; }
+  .hero .hero__title { font-size: min(7.3vw, 30px); }
+  .hero__content { padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+}
+
+/* Keep the fade slides sized even when Swiper first measured a portrait screen. */
+@media (min-width: 48.0625rem) {
+  .legends .legends__swiper { height: calc(var(--legends-w) * 940 / 1044); }
+  .legends .legends__swiper > .swiper-wrapper, .legends .legends__slide { height: 100% !important; }
+}
+
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 1100px) {
+  :root {
+    --top-bar: calc(50px + env(safe-area-inset-top, 0px));
+    --edge: max(14px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    font-size: clamp(10px, 1.25vw, 13px);
+    scroll-padding-top: var(--top-bar);
+  }
+  .header {
+    height: var(--top-bar);
+    padding: env(safe-area-inset-top, 0px) var(--edge) 0;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    border-image: none;
+  }
+  .header::after { display: none; }
+  .header__logo-image { width: auto; height: 29px; }
+  .header .header__nav, .header .header__aside {
+    display: flex;
+    position: absolute;
+    top: calc(50% + env(safe-area-inset-top, 0px) / 2);
+    transform: translateY(-50%);
+  }
+  .header .header__nav { left: var(--edge); }
+  .header__home { margin: 0; }
+  .header .header__aside { right: var(--edge); }
+  .header .header__nav-link, .header__support, .header__socials, .header__account { display: none; }
+  .header__menu {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--champagne);
+  }
+  .header__menu-icon { display: block; width: 28px; height: 28px; position: relative; }
+  .header__menu-bar {
+    display: block;
+    position: absolute;
+    left: 50%;
+    height: 2px;
+    transform: translateX(-50%);
+    border-radius: 2px;
+    background: var(--champagne);
+  }
+  .header__menu-bar--1 { top: 7px; width: 28px; }
+  .header__menu-bar--2 { top: 13px; width: 19px; }
+  .header__menu-bar--3 { top: 19px; width: 11px; }
+  .header.is-menu-open .header__menu-bar--1 { top: 13px; width: 24px; transform: translateX(-50%) rotate(45deg); }
+  .header.is-menu-open .header__menu-bar--2 { opacity: 0; }
+  .header.is-menu-open .header__menu-bar--3 { top: 13px; width: 24px; transform: translateX(-50%) rotate(-45deg); }
+  .header__drawer:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    inset: var(--top-bar) 0 0;
+    padding: 12px calc(var(--edge) + 12px) max(12px, env(safe-area-inset-bottom));
+    gap: 14px;
+    border: 0;
+  }
+  .header__drawer-nav { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .header__drawer-link { color: var(--champagne); font-size: 18px; text-transform: uppercase; text-decoration: none; }
+  .header__drawer-link[data-auth-guest] { display: none !important; }
+  .header__drawer-socials { display: flex; gap: 20px; margin-top: auto; }
+  .header__drawer-socials .header__social { width: 26px; height: 26px; }
+
+  .hero {
+    height: max(300px, 100svh);
+    min-height: 0;
+    max-height: none;
+  }
+  .hero__content {
+    padding: var(--top-bar) var(--edge) max(10px, env(safe-area-inset-bottom));
+    justify-content: flex-end;
+    background: linear-gradient(transparent 40%, rgba(2, 12, 7, .63));
+  }
+  .hero__title { font-size: clamp(19px, 6.2svh, 31px); margin: 0; line-height: 1.03; }
+  .hero__date { font-size: clamp(16px, 4.8svh, 22px); margin: 6px 0; }
+  .hero .hero__button, .nominate [data-nominate-cta-button] { width: clamp(205px, 55svh, 245px); }
+  .hero__image, .hero__video { object-position: 50% 42%; }
+
+  .legends, .nominations, .winners, .faq { scroll-margin-top: 0; }
+  .legends {
+    --legends-h: clamp(218px, calc(100svh - var(--top-bar) - 24px), 440px);
+    --legends-w: min(68vw, calc(var(--legends-h) * 1.45));
+    padding: 12px var(--edge) !important;
+    flex-direction: row;
+    overflow: hidden !important;
+  }
+  .legends .legends__swiper { width: var(--legends-w); height: var(--legends-h); overflow: hidden; }
+  .legends .swiper-wrapper, .legends .legends__slide { height: 100% !important; }
+  .legends .legends__media { height: 100%; position: absolute; inset: 0; }
+  .legends .legends__content { position: absolute; inset: auto 0 0; margin: 0; padding: 0 12px 5px; }
+  .legends .legends__title { font-size: clamp(16px, 5.5svh, 23px); margin-bottom: 4px; }
+  .legends .legends__text { font-size: clamp(12px, 3.7svh, 16px); line-height: 1.22; max-width: 100%; }
+  .legends .legends__arrow { position: relative; inset: auto; transform: none; margin: 0; }
+  :is(.legends__arrow, .nominations__arrow, .winners__arrow) { min-width: 44px; min-height: 44px; }
+
+  .nominations { padding: 24px var(--edge) 18px !important; }
+  .nominations .nominations__intro { margin-bottom: 10px; }
+  .nominations .nominations__heading { font-size: clamp(22px, 6.5svh, 32px); }
+  .nominations .nominations__text { font-size: 14px; margin-top: 6px; max-width: 80vw; }
+  .nominations .nominations__swiper { padding: 4px 0; }
+  .nominations .nominations__visual { height: clamp(105px, 37svh, 180px); }
+  .nominations .nominations__slide .nominations__icon { width: 100%; height: 100%; }
+  .nominations .nominations__title { font-size: clamp(16px, 5svh, 22px) !important; margin-top: 4px; }
+  .nominations .nominations__nav { margin-top: 0; }
+  .nominations .nominations__arrow { width: 46px; height: 44px; }
+
+  .winners { padding: 12px var(--edge) 8px !important; overflow: hidden !important; }
+  .winners .winners__swiper-wrap { overflow: hidden; }
+  .winners__intro { gap: 5px; }
+  .winners .winners__heading { font-size: clamp(22px, 6.5svh, 32px); }
+  .winners .winners__year { font-size: 16px; }
+  .winners .winners__slider { width: 94%; max-width: none; margin-top: 6px; min-height: 0; }
+  .winners .winners__swiper { padding: 0; mask-image: none; }
+  .winners .winners__slide { opacity: 1; transform: none; }
+  .winners .winner-card { width: 100%; gap: 3px !important; min-width: 0; }
+  .winners .winner-card__visual { width: min(100%, 34svh); max-width: 175px !important; }
+  .winners .winner-card__body { display: flex; flex-direction: column; gap: 4px !important; margin-top: 0 !important; }
+  .winners .winner-card__category, .winners .winner-card__name {
+    height: auto; line-height: 1.15; letter-spacing: .035em; margin: 0; overflow-wrap: anywhere;
+  }
+  .winners .winner-card__category { font-size: clamp(10px, 1.35vw, 13px); }
+  .winners .winner-card__name { font-size: clamp(12px, 1.65vw, 17px); }
+  .winners .winners__nav { margin: 0 auto; gap: 12px; }
+  .winners .winners__arrow { width: 46px; height: 44px; }
+}
+
