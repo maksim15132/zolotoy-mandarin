@@ -744,18 +744,22 @@ body {
     background: var(--button-gem-image) center / 100% 100% no-repeat;
   }
   .hero .hero__button, .nominate [data-nominate-cta-button] {
-    width: min(76vw, 260px);
+    --button-gem-image: url("images/button-gem.BZs5PKiX.webp?v=1");
+    width: min(100%, 230px);
     min-width: 0;
     max-width: 100%;
     height: auto;
     min-height: 48px;
-    aspect-ratio: 512 / 121;
+    aspect-ratio: 230 / 68;
     padding: 0 14px;
     flex: none;
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
-  .hero .hero__button .button-gem__text, .nominate .button-gem__text { font-size: clamp(15px, 4vw, 17px); }
+  .hero .hero__button .button-gem__text, .nominate .button-gem__text {
+    font-size: clamp(11.68px, 3.6vw, 13.76px);
+    letter-spacing: .035em;
+  }
   .hero .hero__button[data-reveal] { opacity: 1; transform: none; visibility: visible; }
   .button-gem:active::before { filter: brightness(1.2); transform: scale(.98); }
   .header__drawer { overflow-y: auto; overscroll-behavior: contain; }
@@ -860,7 +864,7 @@ body {
   }
   .hero__title { font-size: clamp(19px, 6.2svh, 31px); margin: 0; line-height: 1.03; }
   .hero__date { font-size: clamp(16px, 4.8svh, 22px); margin: 6px 0; }
-  .hero .hero__button, .nominate [data-nominate-cta-button] { width: clamp(205px, 55svh, 245px); }
+  .hero .hero__button, .nominate [data-nominate-cta-button] { width: clamp(184px, 55svh, 230px); }
   .hero__image, .hero__video { object-position: 50% 42%; }
 
   .legends, .nominations, .winners, .faq { scroll-margin-top: 0; }
