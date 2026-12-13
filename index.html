@@ -37,12 +37,19 @@
         }
         #nominations .award-note {
             display: block;
-            margin: .5em auto 0;
+            margin: .7em auto 0;
+            max-width: min(60ch, 80vw);
+            overflow-wrap: anywhere;
             color: var(--warm-ivory);
             -webkit-text-fill-color: currentColor;
             text-transform: none;
             font: 400 clamp(14px, 1.2vw, 20px)/1.35 Roboto, sans-serif;
             letter-spacing: normal;
+        }
+        #nominations .award-group {
+            margin: 0 auto .6em;
+            color: #eac780;
+            font-weight: 600;
         }
         @media (max-width: 48rem) {
             #nominations .nominations__title { width: 88vw; font-size: clamp(18px, 5.8vw, 28px); }
@@ -289,176 +296,149 @@
                             <div class="swiper-slide nominations__slide" data-award="aida">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M106 17 154 17 111 72 147 72 67 155 88 98 51 98Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/01_ayda_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Айда года<span class="award-note">Человеку, который всегда за любую движуху.</span></p>
+                                <p class="nominations__title">Айда года<span class="award-note">Человек, который всегда за любой движ. Неважно куда, зачем и с кем — главное, айда!</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="chushpan">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/cosplay_392_21fc8c21a7.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/02_chushpan_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Чушпан года</p>
+                                <p class="nominations__title">Чушпан года<span class="award-note">По версии улиц — чушпан, по версии класса — легенда. Свой человек со своим понятием о жизни.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="air">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M36 108 18 89 22 61 46 49 62 53 74 28 106 20 128 32 143 58 163 55 182 73 176 98 161 108Z M53 123H139L128 133H42Z M79 142H116L108 151H70Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/03_vozduhan_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Воздухан года</p>
+                                <p class="nominations__title">Воздухан года<span class="award-note">Мастер громких обещаний и внезапных исчезновений. Сказал, что придёт, — уже хорошо.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="meme">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M36 28H164L177 42V102L164 115H114L78 143V115H36L23 102V42Z M51 61V82H72V61Z M90 61V82H111V61Z M129 61V82H150V61Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/04_chelovek_mem_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Человек-мем года</p>
+                                <p class="nominations__title">Человек-мем года<span class="award-note">Человек, чьи фразы, фотографии и поступки уже стали частью истории класса.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="quiet">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M125 16 95 38 89 67 105 96 134 108 164 101 144 129 112 144 78 140 49 119 35 89 40 55 62 29 91 16ZM139 32 145 48 161 54 145 60 139 76 133 60 117 54 133 48Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/05_tihonya_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Тихоня года</p>
+                                <p class="nominations__title">Тихоня года<span class="award-note">Человек, который знает всё, слышит всех, но предпочитает сохранять загадочность.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="chill">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M14 61 63 44 100 53 137 44 186 61 182 73 175 74 163 104 133 113 114 102 103 78 97 78 86 102 67 113 37 104 25 74 18 73Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/06_chillovyi_paren.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Чиловый парень</p>
+                                <p class="nominations__title">Чиловый парень<span class="award-note">Абсолютное спокойствие в любой ситуации. Даже если завтра экзамен, а подготовка ещё не начиналась.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="sport">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/cup_392_168cd02405.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/07_sportsmen_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Спортсмен года</p>
+                                <p class="nominations__title">Спортсмен года<span class="award-note">За силу, выносливость, спортивные достижения и любовь к активному образу жизни.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="esport">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/game_392_907efa6437.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/08_kibersportsmen_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Киберспортсмен года</p>
+                                <p class="nominations__title">Киберспортсмен года<span class="award-note">Человек, для которого ночь — время тренировок, а утро в школе — время восстановления.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="tech">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/bot_392_9d56ccecca.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/09_tehnik_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Техник года</p>
+                                <p class="nominations__title">Техник года<span class="award-note">Мастер на все руки. И Пентагон взломает, и проектор в кабинете подключит.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="blogger">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/youtube_392_c829b61249.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/10_blogger_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Блогер года</p>
+                                <p class="nominations__title">Блогер года<span class="award-note">Его липсинги видела вся школа, а новые видео ждут больше, чем каникулы.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="music">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/song_392_763f925ebb.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/11_muzykalnyi_artist_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Музыкальный артист года</p>
+                                <p class="nominations__title">Музыкальный артист года<span class="award-note">За музыкальный талант, творческую энергию и способность превратить любую перемену в концерт.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="helper">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/star.B2YNQ4q-.webp" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/12_glavnyi_pomoshchnik.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Главный помощник</p>
+                                <p class="nominations__title">Главный помощник<span class="award-note">Человек, который всегда выручит, объяснит, подскажет и даже скинет домашку в последний момент.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="soul">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M100 12 114 42 148 29 140 63 173 79 141 94 151 130 115 117 100 150 85 117 49 130 59 94 27 79 60 63 52 29 86 42Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/13_dusha_kompanii.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Душа компании</p>
+                                <p class="nominations__title">Душа компании<span class="award-note">С ним любая встреча становится веселее, а самые обычные моменты превращаются в лучшие воспоминания.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="charisma">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M99 10 132 43 134 72 152 54 166 90 153 121 120 142 126 109 101 78 77 111 81 142 49 126 34 93 53 52 62 78 92 44Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/14_harizma_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Харизма года</p>
+                                <p class="nominations__title">Харизма года<span class="award-note">Человек, которому достаточно просто появиться, чтобы привлечь внимание окружающих.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="crush">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M100 145 32 82 28 55 46 31 78 28 100 46 122 28 154 31 172 55 168 82Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/15_krash_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Краш года</p>
+                                <p class="nominations__title">Краш года<span class="award-note">Главный похититель сердец. Тот, ради кого иногда даже хочется прийти в школу.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="couple">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/pair_392_b3bff3f794.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/16_para_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Пара года</p>
+                                <p class="nominations__title">Пара года<span class="award-note">Два человека, которых уже сложно представить по отдельности. Их отношения заслуживают собственной сюжетной линии.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="zavoz">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/W_392_5c1ca36123.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/17_zavoz_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title">Завоз года</p>
+                                <p class="nominations__title">Завоз года<span class="award-note">Событие, которое наделало больше всего шума и стало главной темой обсуждений в классе.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="mandarin">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/Металлический_золотой_мандарин.png" alt="" width="392" height="392" fetchpriority="low">
+                                    <img class="nominations__icon" src="images/nominations-2026/18_mandarin_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title"><span class="award-note">Главные номинации премии</span>Мандарин года<span class="award-note">Кто больше всех завайбил на премии?</span></p>
+                                <p class="nominations__title"><span class="award-note award-group">🏆 Главные номинации премии</span>Мандарин года<span class="award-note">Главная награда премии. Человек, который ярче всех проявил себя и больше всего запомнился зрителям «Золотого мандарина — 2026».</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="queen">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/queen_392_05cfbe48e5.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/19_koroleva_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title"><span class="award-note">Главные номинации премии</span>Королева года</p>
+                                <p class="nominations__title"><span class="award-note award-group">🏆 Главные номинации премии</span>Королева года<span class="award-note">За обаяние, индивидуальность, уверенность в себе и особую атмосферу, которую она создаёт вокруг себя.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="king">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <img class="nominations__icon" src="images/king_392_875b627497.png" alt="" width="392" height="392" loading="lazy">
+                                    <img class="nominations__icon" src="images/nominations-2026/20_korol_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title"><span class="award-note">Главные номинации премии</span>Король года</p>
+                                <p class="nominations__title"><span class="award-note award-group">🏆 Главные номинации премии</span>Король года<span class="award-note">За характер, авторитет, харизму и умение оставаться собой в любой ситуации. Настоящий король нашего класса.</span></p>
                             </div>
                             <div class="swiper-slide nominations__slide" data-award="teacher">
                                 <div class="nominations__visual">
                                     <div class="nominations__glow" aria-hidden="true"></div>
-                                    <svg class="nominations__icon" viewBox="0 0 200 200" width="392" height="392" aria-hidden="true">
-                                        <use href="#award-base"/>
-                                        <path d="M10 55 100 18 190 55 100 92ZM46 82 100 105 154 82V113L100 138 46 113ZM170 68 177 65V100L183 117H164L170 100Z" fill="url(#award-cut)" fill-rule="evenodd" stroke="url(#award-foil)" stroke-width="2.4" stroke-linejoin="round"/>
-                                    </svg>
+                                    <img class="nominations__icon" src="images/nominations-2026/21_klassnyi_rukovoditel_goda.webp" alt="" width="392" height="392" loading="lazy">
                                 </div>
-                                <p class="nominations__title"><span class="award-note">Главные номинации премии</span>Классный руководитель года</p>
+                                <p class="nominations__title"><span class="award-note award-group">🏆 Главные номинации премии</span>Классный руководитель года<span class="award-note">За бесконечное терпение, заботу и умение находить подход к каждому из нас. Человек, который смог объединить всех этих номинантов в один класс и сохранить рассудок.</span></p>
                             </div>
                         </div>
                     </div>
