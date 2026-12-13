@@ -915,3 +915,53 @@ body {
   .winners .winners__arrow { width: 46px; height: 44px; }
 }
 
+.preloader .preloader__media {
+  width: min(100vw, 96vh, 720px);
+  width: min(100vw, 96svh, 720px);
+  aspect-ratio: 1;
+}
+
+.preloader .preloader__logo {
+  width: 51%;
+}
+
+/* Screen removes the black video matte against the pine background. */
+.preloader__ring {
+  position: absolute;
+  inset: 0;
+  background: url("images/loader-hd.webp") center / contain no-repeat;
+  mix-blend-mode: screen;
+  animation: mandarin-orbit 9s linear infinite;
+}
+
+.preloader__ring .preloader__video {
+  mix-blend-mode: normal;
+  opacity: 0;
+}
+
+.preloader__ring.is-playing {
+  background-image: none;
+}
+
+.preloader__ring.is-playing .preloader__video {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .preloader__ring { background-image: url("images/loader-mobile.webp"); }
+}
+
+@keyframes mandarin-orbit {
+  to { transform: rotate(1turn); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader__ring { display: none; }
+}
+
+
+@media (min-width: 48.0625rem) and (hover: hover) and (pointer: fine) {
+  .winner-card__visual--sergey:hover > .winner-card__photo {
+    content: url("images/лысый сергей.png");
+  }
+}
